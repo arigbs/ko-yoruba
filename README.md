@@ -12,6 +12,7 @@ Current version: **v.0.0.0.1**
 - The word bar at the bottom scrolls from 1 to 1,000. The five group labels jump to the start of that section.
 
 The web app is published at `https://arigbs.github.io/orita/apps/ko-yoruba/`.
+Downloadable builds are on the [releases page](https://github.com/arigbs/ko-yoruba/releases).
 
 ## Layout
 
@@ -40,11 +41,12 @@ python scripts/sync_audio.py
 python scripts/build_inventory.py
 ```
 
-## Portable Windows executable
+## Release builds
 
 ```powershell
 npm install
 npm run pack
+npm run pack-web
 ```
 
-The executable is written to `dist/KoYoruba.exe`. The 1,000 clips are packed inside it.
+`npm run pack` writes `dist/KoYoruba.exe`. `npm run pack-web` writes `dist/KoYoruba-web-<version>.zip`. Attach those files to the matching GitHub release. The Oríta app page ships from that release.

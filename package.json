@@ -11,6 +11,7 @@
   "scripts": {
     "start": "electron .",
     "pack": "electron-builder --win portable",
+    "pack-web": "python scripts/pack_web.py",
     "inventory": "python scripts/build_inventory.py",
     "sync-audio": "python scripts/sync_audio.py",
     "sync-web": "python scripts/sync_web_app.py"
