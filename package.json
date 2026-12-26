@@ -1,0 +1,43 @@
+{
+  "name": "ko-yoruba",
+  "productName": "Kọ́ Yorùbá",
+  "version": "0.0.1",
+  "displayVersion": "0.0.0.1",
+  "description": "Yoruba word practice with audio",
+  "main": "main.js",
+  "author": "Kọ́ Yorùbá",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win portable",
+    "inventory": "python scripts/build_inventory.py",
+    "sync-audio": "python scripts/sync_audio.py",
+    "sync-web": "python scripts/sync_web_app.py"
+  },
+  "build": {
+    "appId": "org.koyoruba.app",
+    "productName": "KoYoruba",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "styles.css",
+      "app.js",
+      "version.js",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "KoYoruba.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}

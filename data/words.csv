@@ -1,0 +1,1001 @@
+﻿study_number,sheet,category,norwegian,english,yoruba
+1,1,People & reference,jeg,I,èmi
+2,1,People & reference,du,you (sing.),ìwọ
+3,1,People & reference,det,it,ó
+4,1,People & reference,han,he,òun
+5,1,People & reference,vi,we,àwa
+6,1,People & reference,hun,she,òun
+7,1,People & reference,de,they,àwọn
+8,1,People & reference,dere,you (plural),ẹ̀yin
+9,1,People & reference,meg,me,mí
+10,1,People & reference,deg,you (object),ọ
+11,1,People & reference,oss,us,wa
+12,1,People & reference,dem,them,wọn
+13,1,People & reference,seg,oneself,ara ẹni
+14,1,People & reference,ham,him,òun
+15,1,People & reference,henne,her,òun
+16,1,People & reference,man,one,a
+17,1,People & reference,min / mitt / mine,my,mi
+18,1,People & reference,din / ditt / dine,your (sing.),rẹ
+19,1,People & reference,hans,his,rẹ̀
+20,1,People & reference,hennes,her,rẹ̀
+21,1,People & reference,vår / vårt / våre,our,wa
+22,1,People & reference,deres,your (pl.),yín
+23,1,People & reference,sin / si / sitt / sine,one’s own,tirẹ̀
+24,1,People & reference,selv,self,fúnra ẹni
+25,1,People & reference,hverandre,each other,ara wọn
+26,1,Questions & quantity,hva,what,kí ni
+27,1,Questions & quantity,hvor,where,níbo
+28,1,Questions & quantity,hvem,who,ta ni
+29,1,Questions & quantity,hvorfor,why,kí ló dé
+30,1,Questions & quantity,hvordan,how,báwo
+31,1,Questions & quantity,når,when,nígbà wo
+32,1,Questions & quantity,hvilken / hvilket / hvilke,which,èwo
+33,1,Questions & quantity,noen,some,díẹ̀
+34,1,Questions & quantity,noe,something,nǹkan kan
+35,1,Questions & quantity,all / alt / alle,all,gbogbo
+36,1,Questions & quantity,ingen / intet,no,kò sí ẹnìkan
+37,1,Questions & quantity,ingenting,nothing,kò sí nǹkan
+38,1,Questions & quantity,hver / hvert,each,olúkúlùkù
+39,1,Questions & quantity,den / det / de,that,ìyẹn
+40,1,Questions & quantity,denne / dette / disse,this,èyí
+41,1,Questions & quantity,annen / annet / andre,other,mìíràn
+42,1,Questions & quantity,samme,same,kan náà
+43,1,Questions & quantity,begge,both,méjèèjì
+44,1,Questions & quantity,"mye → mer, mest",much,"púpọ̀ → púpọ̀ sí i, púpọ̀ jùlọ"
+45,1,Questions & quantity,"mange → flere, flest",many,"púpọ̀ → púpọ̀ sí i, èyí tó pọ̀ jù"
+46,1,Questions & quantity,litt,a little,díẹ̀
+47,1,Questions & quantity,ekstra,extra,àfikún
+48,1,Questions & quantity,halv,half,ìdajì
+49,1,Questions & quantity,null,zero,òdo
+50,1,Questions & quantity,nok,enough,tó
+51,1,Core verbs A,"være → er, var, vært",be,jẹ́
+52,1,Core verbs A,"ha → har, hadde, hatt",have,ní
+53,1,Core verbs A,kunne,can,lè
+54,1,Core verbs A,ville,want,fẹ́
+55,1,Core verbs A,skulle,shall,yóò
+56,1,Core verbs A,måtte,must,gbọdọ̀
+57,1,Core verbs A,gjøre,do,ṣe
+58,1,Core verbs A,si,say,sọ
+59,1,Core verbs A,gå,go,lọ
+60,1,Core verbs A,komme,come,wá
+61,1,Core verbs A,se,see,rí
+62,1,Core verbs A,vite,know (a fact),mọ̀
+63,1,Core verbs A,ta,take,mú
+64,1,Core verbs A,få,get,gba
+65,1,Core verbs A,bli,become,di
+66,1,Core verbs A,la,let,jẹ́ kí
+67,1,Core verbs A,gi,give,fún
+68,1,Core verbs A,tro,believe,gbàgbọ́
+69,1,Core verbs A,trenge,need,nílò
+70,1,Core verbs A,mene,mean,túmọ̀ sí
+71,1,Core verbs A,snakke,speak,sọ̀rọ̀
+72,1,Core verbs A,like,like,fẹ́ràn
+73,1,Core verbs A,finne,find,rí
+74,1,Core verbs A,stå,stand,dúró
+75,1,Core verbs A,høre,hear,gbọ́
+76,1,Core verbs B,kjenne,know,mọ̀
+77,1,Core verbs B,hjelpe,help,ràn lọ́wọ́
+78,1,Core verbs B,forstå,understand,yé
+79,1,Core verbs B,skje,happen,ṣẹlẹ̀
+80,1,Core verbs B,hete,be called,ń jẹ́
+81,1,Core verbs B,holde,hold,di mú
+82,1,Core verbs B,huske,remember,rántí
+83,1,Core verbs B,fortelle,tell,sọ fún
+84,1,Core verbs B,vente,wait,dúró de
+85,1,Core verbs B,synes,think,rò
+86,1,Core verbs B,klare,manage,ṣe é
+87,1,Core verbs B,føle,feel,ní ìmọ̀lára
+88,1,Core verbs B,håpe,hope,ní ìrètí
+89,1,Core verbs B,virke,seem,dà bí
+90,1,Core verbs B,prøve,try,gbìyànjú
+91,1,Core verbs B,bruke,use,lò
+92,1,Core verbs B,spørre,ask,béèrè
+93,1,Core verbs B,svare,answer,dáhùn
+94,1,Core verbs B,bo,live,gbé
+95,1,Core verbs B,spise,eat,jẹun
+96,1,Core verbs B,drikke,drink,mu
+97,1,Core verbs B,sove,sleep,sùn
+98,1,Core verbs B,lese,read,kà
+99,1,Core verbs B,skrive,write,kọ
+100,1,Core verbs B,lære,learn,kọ́
+101,1,Sentence links,ikke,not,kò
+102,1,Sentence links,og,and,àti
+103,1,Sentence links,å,to (infinitive),láti
+104,1,Sentence links,at,that (clause),pé
+105,1,Sentence links,som,who,tí
+106,1,Sentence links,men,but,ṣùgbọ́n
+107,1,Sentence links,eller,or,tàbí
+108,1,Sentence links,hvis,if,tí
+109,1,Sentence links,fordi,because,nítorí
+110,1,Sentence links,så,so,nítorí náà
+111,1,Sentence links,også,also,pẹ̀lú
+112,1,Sentence links,bare,only,nìkan
+113,1,Sentence links,jo,yes (to a negative),bẹ́ẹ̀ni
+114,1,Sentence links,vel,well,dáadáa
+115,1,Sentence links,kanskje,perhaps,bóyá
+116,1,Sentence links,heller,rather,kàkà
+117,1,Sentence links,enn,than,ju
+118,1,Sentence links,mens,while,nígbà tí
+119,1,Sentence links,selvfølgelig,of course,dájúdájú
+120,1,Sentence links,ja,yes,bẹ́ẹ̀ni
+121,1,Sentence links,nei,no,bẹ́ẹ̀kọ́
+122,1,Sentence links,hei,hi,Ẹ ǹlẹ́ 
+123,1,Sentence links,takk,thanks,ẹ ṣé
+124,1,Sentence links,unnskyld,excuse me,ẹ má bínú
+125,1,Sentence links,gjerne,gladly,tayọ̀tayọ̀
+126,1,Position & direction,i,in,nínú
+127,1,Position & direction,på,on,lórí
+128,1,Position & direction,til,to,sí
+129,1,Position & direction,med,with,pẹ̀lú
+130,1,Position & direction,for,for,fún
+131,1,Position & direction,av,of,ti
+132,1,Position & direction,om,about,nípa
+133,1,Position & direction,fra,from,láti
+134,1,Position & direction,etter,after,lẹ́yìn
+135,1,Position & direction,ved,by,ní ẹ̀gbẹ́
+136,1,Position & direction,over,over,lókè
+137,1,Position & direction,før,before,ṣáájú
+138,1,Position & direction,mot,towards,sí ìhà
+139,1,Position & direction,uten,without,láìsí
+140,1,Position & direction,under,under,lábẹ́
+141,1,Position & direction,hos,at someone’s,ní ọ̀dọ̀
+142,1,Position & direction,mellom,between,láàárín
+143,1,Position & direction,her,here,níbí
+144,1,Position & direction,der,there,níbẹ̀
+145,1,Position & direction,ut,out,jáde
+146,1,Position & direction,inn,in,wọlé
+147,1,Position & direction,opp,up,sókè
+148,1,Position & direction,ned,down,sílẹ̀
+149,1,Position & direction,tilbake,back,padà
+150,1,Position & direction,hjem,home (direction),sílé
+151,1,Time & basic numbers,nå,now,báyìí
+152,1,Time & basic numbers,da,then,nígbà náà
+153,1,Time & basic numbers,igjen,again,lẹ́ẹ̀kan sí i
+154,1,Time & basic numbers,aldri,never,láíláí
+155,1,Time & basic numbers,alltid,always,nígbà gbogbo
+156,1,Time & basic numbers,snart,soon,láìpẹ́
+157,1,Time & basic numbers,lenge,a long time,fún ìgbà pípẹ́
+158,1,Time & basic numbers,ofte,often,nígbà púpọ̀
+159,1,Time & basic numbers,allerede,already,ti
+160,1,Time & basic numbers,ennå,yet,síbẹ̀
+161,1,Time & basic numbers,en dag,day,ọjọ́
+162,1,Time & basic numbers,et år,year,ọdún
+163,1,Time & basic numbers,en tid,time,àkókò
+164,1,Time & basic numbers,en gang,time,ìgbà kan
+165,1,Time & basic numbers,en morgen,morning,òwúrọ̀
+166,1,Time & basic numbers,en kveld,evening,ìrọ̀lẹ́
+167,1,Time & basic numbers,en natt,night,òru
+168,1,Time & basic numbers,en / ett,one,ọ̀kan
+169,1,Time & basic numbers,to,two,méjì
+170,1,Time & basic numbers,tre,three,mẹ́ta
+171,1,Time & basic numbers,fire,four,mẹ́rin
+172,1,Time & basic numbers,fem,five,márùn
+173,1,Time & basic numbers,seks,six,mẹ́fà
+174,1,Time & basic numbers,sju,seven,méje
+175,1,Time & basic numbers,ti,ten,mẹ́wàá
+176,1,Descriptions & essentials,"god → godt, gode",good,dára
+177,1,Descriptions & essentials,bra,good,dára
+178,1,Descriptions & essentials,stor,big,ńlá
+179,1,Descriptions & essentials,"liten → lite, små",small,kékeré
+180,1,Descriptions & essentials,ny,new,tuntun
+181,1,Descriptions & essentials,gammel,old,àtijọ́
+182,1,Descriptions & essentials,viktig,important,pàtàkì
+183,1,Descriptions & essentials,riktig,correct,tó tọ́
+184,1,Descriptions & essentials,vanskelig,difficult,nira
+185,1,Descriptions & essentials,lett,easy,rọrùn
+186,1,Descriptions & essentials,glad,happy,inú dídùn
+187,1,Descriptions & essentials,redd,afraid,bẹ̀rù
+188,1,Descriptions & essentials,sikker,sure,dájú
+189,1,Descriptions & essentials,ferdig,finished,parí
+190,1,Descriptions & essentials,veldig,very,púpọ̀
+191,1,Descriptions & essentials,et barn,child,ọmọ
+192,1,Descriptions & essentials,en venn,friend,ọ̀rẹ́
+193,1,Descriptions & essentials,et navn,name,orúkọ
+194,1,Descriptions & essentials,et sted,place,ibi
+195,1,Descriptions & essentials,en ting,thing,nǹkan
+196,1,Descriptions & essentials,et spørsmål,question,ìbéèrè
+197,1,Descriptions & essentials,et hus,house,ilé
+198,1,Descriptions & essentials,en jobb,job,iṣẹ́
+199,1,Descriptions & essentials,mat (en),food,oúnjẹ
+200,1,Descriptions & essentials,vann (et),water,omi
+201,2,Everyday actions,jobbe,work,ṣiṣẹ́
+202,2,Everyday actions,lage,make,ṣe
+203,2,Everyday actions,kjøpe,buy,rà
+204,2,Everyday actions,betale,pay,san
+205,2,Everyday actions,åpne,open,ṣí
+206,2,Everyday actions,lukke,close,tì
+207,2,Everyday actions,begynne,begin,bẹ̀rẹ̀
+208,2,Everyday actions,slutte,finish,parí
+209,2,Everyday actions,vaske,wash,fọ
+210,2,Everyday actions,rydde,tidy up,tún ṣe
+211,2,Everyday actions,ringe,phone / ring,pe
+212,2,Everyday actions,sende,send,rán
+213,2,Everyday actions,møte,meet,pàdé
+214,2,Everyday actions,besøke,visit,bẹ̀wò
+215,2,Everyday actions,leke,play (children),ṣeré
+216,2,Everyday actions,spille,play (game),ṣeré
+217,2,Everyday actions,trene,exercise,ṣe eré ìmárale
+218,2,Everyday actions,reise,travel,rin ìrìnàjò
+219,2,Everyday actions,kjøre,drive,wakọ̀
+220,2,Everyday actions,løpe,run,sáré
+221,2,Everyday actions,sitte,sit,jókòó
+222,2,Everyday actions,ligge,lie / be lying,dùbúlẹ̀
+223,2,Everyday actions,legge,lay / put,fi sílẹ̀
+224,2,Everyday actions,sette,set / put,gbé kalẹ̀
+225,2,Everyday actions,hente,fetch,mú wá
+226,2,Routines & interaction,våkne,wake up,jí
+227,2,Routines & interaction,sovne,fall asleep,sùn lọ
+228,2,Routines & interaction,dusje,shower,wẹ̀
+229,2,Routines & interaction,bade,bathe,wẹ̀
+230,2,Routines & interaction,pusse,brush,fọ
+231,2,Routines & interaction,kle,dress / clothe,wọ aṣọ
+232,2,Routines & interaction,bytte,swap,pààrọ̀
+233,2,Routines & interaction,bære,carry,gbé
+234,2,Routines & interaction,velge,choose,yan
+235,2,Routines & interaction,sammenligne,compare,fiwé
+236,2,Routines & interaction,savne,miss (someone),ṣàfẹ́rí
+237,2,Routines & interaction,smile,smile,rẹ́rìn-ín músẹ́
+238,2,Routines & interaction,le,laugh,rẹ́rìn-ín
+239,2,Routines & interaction,gråte,cry,sunkún
+240,2,Routines & interaction,hilse,greet,kí
+241,2,Routines & interaction,takke,thank,dúpẹ́
+242,2,Routines & interaction,invitere,invite,pè
+243,2,Routines & interaction,reparere,repair,tún ṣe
+244,2,Routines & interaction,følge,follow,tẹ̀lé
+245,2,Routines & interaction,stoppe,stop,dáwọ́ dúró
+246,2,Routines & interaction,flytte,move home,kó lọ sí ibòmíràn
+247,2,Routines & interaction,koke,boil / cook,sè
+248,2,Routines & interaction,steke,fry / roast,dín
+249,2,Routines & interaction,bestille,order / book,paṣẹ
+250,2,Routines & interaction,smake,taste,tọ́
+251,2,People & family,en person,person,ènìyàn
+252,2,People & family,et menneske,human being,ènìyàn
+253,2,People & family,en mann,man,ọkùnrin
+254,2,People & family,en kvinne,woman,obìnrin
+255,2,People & family,en gutt,boy,ọmọkùnrin
+256,2,People & family,en jente,girl,ọmọbìnrin
+257,2,People & family,en familie,family,ìdílé
+258,2,People & family,en mor,mother,ìyá
+259,2,People & family,en far,father,bàbá
+260,2,People & family,en forelder,parent,òbí
+261,2,People & family,en sønn,son,ọmọkùnrin
+262,2,People & family,en datter,daughter,ọmọbìnrin
+263,2,People & family,en bror,brother,arákùnrin
+264,2,People & family,en søster,sister,arábìnrin
+265,2,People & family,et søsken,sibling,ará
+266,2,People & family,en bestemor,grandmother,ìyá àgbà
+267,2,People & family,en bestefar,grandfather,bàbá àgbà
+268,2,People & family,en kone,wife,aya
+269,2,People & family,en ektemann,husband,ọkọ
+270,2,People & family,en kjæreste,partner,olólùfẹ́
+271,2,People & family,en nabo,neighbour,aládùúgbò
+272,2,People & family,en kollega,colleague,alábàáṣiṣẹ́
+273,2,People & family,en gjest,guest,àlejò
+274,2,People & family,en voksen,adult,àgbàlagbà
+275,2,People & family,en ungdom,young person,ọ̀dọ́
+276,2,Home & belongings,en bolig,dwelling,ibùgbé
+277,2,Home & belongings,en leilighet,flat,ilé ìyàrá
+278,2,Home & belongings,en hage,garden,ọgbà
+279,2,Home & belongings,et rom,room,yàrá
+280,2,Home & belongings,et kjøkken,kitchen,ilé ìdáná
+281,2,Home & belongings,et bad,bathroom,yàrá ìwẹ̀
+282,2,Home & belongings,et soverom,bedroom,yàrá ìsùn
+283,2,Home & belongings,en stue,living room,yàrá ìgbàlejò
+284,2,Home & belongings,en dør,door,ìlẹ̀kùn
+285,2,Home & belongings,et vindu,window,fèrèsé
+286,2,Home & belongings,en vegg,wall,ògiri
+287,2,Home & belongings,et gulv,floor,ilẹ̀
+288,2,Home & belongings,et tak,roof / ceiling,òrùlé / àjà
+289,2,Home & belongings,et bord,table,tábìlì
+290,2,Home & belongings,en stol,chair,àga
+291,2,Home & belongings,en seng,bed,ibùsùn
+292,2,Home & belongings,en sofa,sofa,sófà
+293,2,Home & belongings,et skap,cupboard,kọ́bọ̀ọ̀dù
+294,2,Home & belongings,en lampe,lamp,fìtílà
+295,2,Home & belongings,en nøkkel,key,kọ́kọ́rọ́
+296,2,Home & belongings,en telefon,telephone,fóònù
+297,2,Home & belongings,en bok,book,ìwé
+298,2,Home & belongings,en veske,bag,àpò
+299,2,Home & belongings,en sekk,backpack,àpò ẹ̀yìn
+300,2,Home & belongings,et håndkle,towel,táwẹ́lì
+301,2,Food & drink,et brød,bread,búrẹ́dì
+302,2,Food & drink,et egg,egg,ẹyin
+303,2,Food & drink,melk (en),milk,wàrà
+304,2,Food & drink,ost (en),cheese,wàràkàṣì
+305,2,Food & drink,smør (et),butter,bọ́tà
+306,2,Food & drink,kjøtt (et),meat,ẹran
+307,2,Food & drink,en fisk,fish,ẹja
+308,2,Food & drink,en kylling,chicken,adìẹ
+309,2,Food & drink,ris (en),rice,ìrẹsì
+310,2,Food & drink,pasta (en),pasta,pásítà
+311,2,Food & drink,en potet,potato,iṣu òyìnbó
+312,2,Food & drink,en grønnsak,vegetable,ẹ̀fọ́
+313,2,Food & drink,frukt (en),fruit,èso
+314,2,Food & drink,et eple,apple,ápù
+315,2,Food & drink,en banan,banana,ọ̀gẹ̀dẹ̀
+316,2,Food & drink,en tomat,tomato,tòmátì
+317,2,Food & drink,en løk,onion,àlùbọ́sà
+318,2,Food & drink,en gulrot,carrot,kárọ̀ọ̀tì
+319,2,Food & drink,kaffe (en),coffee,kọfí
+320,2,Food & drink,te (en),tea,tii
+321,2,Food & drink,juice (en),juice,omi èso
+322,2,Food & drink,et øl,beer,ọtí
+323,2,Food & drink,vin (en),wine,wáìnì
+324,2,Food & drink,sukker (et),sugar,sùgà
+325,2,Food & drink,salt (et),salt,iyọ̀
+326,2,Meals & clothing,en frokost,breakfast,oúnjẹ àárọ̀
+327,2,Meals & clothing,en lunsj,lunch,oúnjẹ ọ̀sán
+328,2,Meals & clothing,en middag,dinner,oúnjẹ alẹ́
+329,2,Meals & clothing,et måltid,meal,oúnjẹ
+330,2,Meals & clothing,en tallerken,plate,àwo
+331,2,Meals & clothing,en kopp,cup,ife
+332,2,Meals & clothing,et glass,glass,giláàsì
+333,2,Meals & clothing,en kniv,knife,ọ̀bẹ
+334,2,Meals & clothing,en gaffel,fork,fọ́ọ̀kì
+335,2,Meals & clothing,en skål,bowl,àwokòtò
+336,2,Meals & clothing,en flaske,bottle,ìgò
+337,2,Meals & clothing,en pose,bag,àpò
+338,2,Meals & clothing,et plagg,garment,aṣọ
+339,2,Meals & clothing,klær (flertall),clothes,aṣọ
+340,2,Meals & clothing,en jakke,jacket,jákẹ́ẹ̀tì
+341,2,Meals & clothing,en bukse,trousers,ṣòkòtò
+342,2,Meals & clothing,en genser,jumper,aṣọ òtútù
+343,2,Meals & clothing,en skjorte,shirt,ṣẹ́ẹ̀tì
+344,2,Meals & clothing,en kjole,dress,aṣọ obìnrin
+345,2,Meals & clothing,en sko,shoe,bàtà
+346,2,Meals & clothing,en sokk,sock,ìbọ̀sẹ̀
+347,2,Meals & clothing,en lue,warm hat,fìlà
+348,2,Meals & clothing,en hanske,glove,ìbọ̀wọ́
+349,2,Meals & clothing,et skjerf,scarf,aṣọ ọrùn
+350,2,Meals & clothing,en paraply,umbrella,agbòrùn
+351,2,Everyday descriptions,varm,warm,gbóná
+352,2,Everyday descriptions,kald,cold,tútù
+353,2,Everyday descriptions,ren,clean,mọ́
+354,2,Everyday descriptions,skitten,dirty,dọ̀tí
+355,2,Everyday descriptions,tørr,dry,gbẹ
+356,2,Everyday descriptions,våt,wet,tutù
+357,2,Everyday descriptions,full,full,kún
+358,2,Everyday descriptions,tom,empty,òfo
+359,2,Everyday descriptions,åpen,open,ṣíṣí
+360,2,Everyday descriptions,stengt,closed,títì
+361,2,Everyday descriptions,billig,cheap,pọ́
+362,2,Everyday descriptions,dyr,expensive,wọ́n
+363,2,Everyday descriptions,fin,nice / fine,dára
+364,2,Everyday descriptions,pen,pretty,lẹ́wà
+365,2,Everyday descriptions,stygg,ugly,burẹ́wà
+366,2,Everyday descriptions,lang,long,gùn
+367,2,Everyday descriptions,kort,short,kúrú
+368,2,Everyday descriptions,høy,high / tall,ga
+369,2,Everyday descriptions,lav,low,rẹ̀lẹ̀
+370,2,Everyday descriptions,bred,wide,fẹ̀
+371,2,Everyday descriptions,smal,narrow,tóóró
+372,2,Everyday descriptions,tung,heavy,wúwo
+373,2,Everyday descriptions,rask,quick,yára
+374,2,Everyday descriptions,langsom,slow,lọ́ra
+375,2,Everyday descriptions,sterk,strong,lágbára
+376,2,"Needs, colour & place",sulten,hungry,ebi ń pa ni
+377,2,"Needs, colour & place",tørst,thirsty,òǹgbẹ ń gbẹ ni
+378,2,"Needs, colour & place",trøtt,tired,rẹ̀
+379,2,"Needs, colour & place",syk,ill,ṣàìsàn
+380,2,"Needs, colour & place",frisk,healthy,lera
+381,2,"Needs, colour & place",opptatt,busy / taken,ní iṣẹ́ lọ́wọ́
+382,2,"Needs, colour & place",ledig,free / vacant,ṣílẹ̀
+383,2,"Needs, colour & place",hyggelig,pleasant,dùn
+384,2,"Needs, colour & place",snill,kind,ní inú rere
+385,2,"Needs, colour & place",rolig,calm,balẹ̀
+386,2,"Needs, colour & place",svak,weak,aláìlágbára
+387,2,"Needs, colour & place",hvit,white,funfun
+388,2,"Needs, colour & place",svart,black,dúdú
+389,2,"Needs, colour & place",rød,red,pupa
+390,2,"Needs, colour & place",blå,blue,búlúù
+391,2,"Needs, colour & place",grønn,green,àwọ̀ ewé
+392,2,"Needs, colour & place",gul,yellow,yẹ́lò
+393,2,"Needs, colour & place",brun,brown,búráùn
+394,2,"Needs, colour & place",sammen,together,papọ̀
+395,2,"Needs, colour & place",alene,alone,nìkan
+396,2,"Needs, colour & place",inne,indoors,nínú ilé
+397,2,"Needs, colour & place",ute,outside,ní ìta
+398,2,"Needs, colour & place",hjemme,at home,nílé
+399,2,"Needs, colour & place",borte,away,lọ
+400,2,"Needs, colour & place",nær,near,nítòsí
+401,3,Shopping & money,en butikk,shop,ilé ìtajà
+402,3,Shopping & money,en kunde,customer,oníbàárà
+403,3,Shopping & money,en pris,price,iye owó
+404,3,Shopping & money,penger (flertall),money,owó
+405,3,Shopping & money,en krone,krone,kórónà
+406,3,Shopping & money,en bank,bank,bánkì
+407,3,Shopping & money,en konto,account,àkọọ́lẹ̀
+408,3,Shopping & money,et bankkort,bank card,káàdì bánkì
+409,3,Shopping & money,en regning,bill,ìwé owó
+410,3,Shopping & money,en kvittering,receipt,ìwé ẹ̀rí ìsanwó
+411,3,Shopping & money,et tilbud,offer / deal,ìpèsè pàtàkì
+412,3,Shopping & money,en rabatt,discount,ẹ̀dinwó
+413,3,Shopping & money,en vare,item / goods,ọjà
+414,3,Shopping & money,en størrelse,size,ìwọ̀n
+415,3,Shopping & money,en kasse,checkout,ibi ìsanwó
+416,3,Shopping & money,en betaling,payment,ìsanwó
+417,3,Shopping & money,kontanter (flertall),cash,owó ọwọ́
+418,3,Shopping & money,koste,cost,ná
+419,3,Shopping & money,selge,sell,tà
+420,3,Shopping & money,handle,shop,ra ọjà
+421,3,Shopping & money,låne,borrow / lend,yá
+422,3,Shopping & money,eie,own,ní
+423,3,Shopping & money,spare,save,tọ́jú owó
+424,3,Shopping & money,leie,rent,háyà
+425,3,Shopping & money,returnere,return (goods),dá padà
+426,3,Transport & travel,en buss,bus,bọ́ọ̀sì
+427,3,Transport & travel,et tog,train,ọkọ̀ ojú irin
+428,3,Transport & travel,en trikk,tram,ọkọ̀ ojú irin kékeré
+429,3,Transport & travel,en bil,car,ọkọ̀
+430,3,Transport & travel,en sykkel,bicycle,kẹ̀kẹ́
+431,3,Transport & travel,et fly,aeroplane,ọkọ̀ òfurufú
+432,3,Transport & travel,en båt,boat,ọkọ̀ ojú omi
+433,3,Transport & travel,en billett,ticket,tíkẹ́ẹ̀tì
+434,3,Transport & travel,en stasjon,station,ibùdó
+435,3,Transport & travel,en holdeplass,bus/tram stop,ibùdó bọ́ọ̀sì
+436,3,Transport & travel,en flyplass,airport,pápá ọkọ̀ òfurufú
+437,3,Transport & travel,en vei,road,ọ̀nà
+438,3,Transport & travel,en gate,street,òpópónà
+439,3,Transport & travel,et kart,map,máàpù
+440,3,Transport & travel,en tur,trip / walk,ìrìnàjò
+441,3,Transport & travel,en ferie,holiday,ìsinmi
+442,3,Transport & travel,et hotell,hotel,ilé ìtura
+443,3,Transport & travel,en koffert,suitcase,àpò ìrìnàjò
+444,3,Transport & travel,bagasje (en),luggage,ẹrù
+445,3,Transport & travel,et pass,passport,ìwé ìrìnnà
+446,3,Transport & travel,en avgang,departure,ìjáde
+447,3,Transport & travel,en ankomst,arrival,dídé
+448,3,Transport & travel,en sjåfør,driver,awakọ̀
+449,3,Transport & travel,parkere,park,pa mọ́
+450,3,Transport & travel,rekke,catch / reach,bá
+451,3,Work & working life,arbeid (et),work,iṣẹ́
+452,3,Work & working life,en arbeidsplass,workplace,ibi iṣẹ́
+453,3,Work & working life,en sjef,boss,olórí
+454,3,Work & working life,en ansatt,employee,òṣìṣẹ́
+455,3,Work & working life,en arbeidsgiver,employer,agbanisíṣẹ́
+456,3,Work & working life,en lønn,pay / salary,owó oṣù
+457,3,Work & working life,en stilling,job position,ipò iṣẹ́
+458,3,Work & working life,en søknad,application,ìwé ìbéèrè iṣẹ́
+459,3,Work & working life,en avtale,agreement,àdéhùn
+460,3,Work & working life,en kontrakt,contract,àdéhùn iṣẹ́
+461,3,Work & working life,en samtale,conversation,ìjíròrò
+462,3,Work & working life,en oppgave,task,iṣẹ́ ṣíṣe
+463,3,Work & working life,en pause,break,ìsinmi díẹ̀
+464,3,Work & working life,et kontor,office,ọ́fíìsì
+465,3,Work & working life,en bedrift,company,ilé-iṣẹ́
+466,3,Work & working life,ansvar (et),responsibility,ojúṣe
+467,3,Work & working life,en erfaring,experience,ìrírí
+468,3,Work & working life,en plan,plan,ètò
+469,3,Work & working life,et prosjekt,project,iṣẹ́ àkànṣe
+470,3,Work & working life,en frist,deadline,ọjọ́ ìparí
+471,3,Work & working life,arbeide,work,ṣiṣẹ́
+472,3,Work & working life,søke,apply / search,wá iṣẹ́
+473,3,Work & working life,planlegge,plan,gbé ètò kalẹ̀
+474,3,Work & working life,samarbeide,cooperate,ṣiṣẹ́ pọ̀
+475,3,Work & working life,tjene,earn,jèrè
+476,3,Study & communication,en skole,school,ilé ìwé
+477,3,Study & communication,et universitet,university,yunifásítì
+478,3,Study & communication,en student,student,akẹ́kọ̀ọ́
+479,3,Study & communication,en elev,pupil,akẹ́kọ̀ọ́
+480,3,Study & communication,en lærer,teacher,olùkọ́
+481,3,Study & communication,et kurs,course,ẹ̀kọ́
+482,3,Study & communication,en klasse,class,kíláàsì
+483,3,Study & communication,en time,hour / lesson,wákàtí
+484,3,Study & communication,et fag,subject,ẹ̀kọ́
+485,3,Study & communication,et språk,language,èdè
+486,3,Study & communication,et ord,word,ọ̀rọ̀
+487,3,Study & communication,en setning,sentence,gbólóhùn
+488,3,Study & communication,en tekst,text,ìwé
+489,3,Study & communication,et brev,letter,lẹ́tà
+490,3,Study & communication,en e-post,email,ímeèlì
+491,3,Study & communication,en beskjed,message,ìránṣẹ́
+492,3,Study & communication,en eksamen,exam,ìdánwò
+493,3,Study & communication,en lekse,homework task,iṣẹ́ ilé
+494,3,Study & communication,en penn,pen,gègé
+495,3,Study & communication,papir (et),paper,ìwé
+496,3,Study & communication,en datamaskin,computer,kọ̀ǹpútà
+497,3,Study & communication,øve,practise,ṣe àdáṣe
+498,3,Study & communication,studere,study,kàwé
+499,3,Study & communication,forklare,explain,ṣàlàyé
+500,3,Study & communication,gjenta,repeat,tún sọ
+501,3,Body & health,en kropp,body,ara
+502,3,Body & health,et hode,head,orí
+503,3,Body & health,et øye,eye,ojú
+504,3,Body & health,et øre,ear,etí
+505,3,Body & health,en nese,nose,imú
+506,3,Body & health,en munn,mouth,ẹnu
+507,3,Body & health,en tann,tooth,eyín
+508,3,Body & health,en hals,throat / neck,ọrùn
+509,3,Body & health,en arm,arm,apá
+510,3,Body & health,en hånd,hand,ọwọ́
+511,3,Body & health,en finger,finger,ìka
+512,3,Body & health,et bein,leg / bone,ẹsẹ̀ / egungun
+513,3,Body & health,en fot,foot,ẹsẹ̀
+514,3,Body & health,en rygg,back,ẹ̀yìn
+515,3,Body & health,en mage,stomach,inú
+516,3,Body & health,et hjerte,heart,ọkàn
+517,3,Body & health,en lege,doctor,dókítà
+518,3,Body & health,en tannlege,dentist,dókítà eyín
+519,3,Body & health,et sykehus,hospital,ilé ìwòsàn
+520,3,Body & health,et apotek,pharmacy,ilé ìtajà oògùn
+521,3,Body & health,en medisin,medicine,oògùn
+522,3,Body & health,en smerte,pain,ìrora
+523,3,Body & health,feber (en),fever,ibà
+524,3,Body & health,hoste (en),cough,ikọ́
+525,3,Body & health,en skade,injury,ìfarapa
+526,3,Care & public services,en sykdom,illness,àìsàn
+527,3,Care & public services,en resept,prescription,ìwé oògùn
+528,3,Care & public services,en behandling,treatment,ìtọ́jú
+529,3,Care & public services,en pasient,patient,aláìsàn
+530,3,Care & public services,en sykepleier,nurse,nọ́ọ̀sì
+531,3,Care & public services,en ambulanse,ambulance,ọkọ̀ aláìsàn
+532,3,Care & public services,politi (et),police force,ọlọ́pàá
+533,3,Care & public services,en brann,fire,iná
+534,3,Care & public services,en ulykke,accident,ìjàǹbá
+535,3,Care & public services,en nødssituasjon,emergency,ipò ìpayà
+536,3,Care & public services,en adresse,address,àdírẹ́ẹ̀sì
+537,3,Care & public services,et nummer,number,nọ́ńbà
+538,3,Care & public services,et skjema,form,fọ́ọ̀mù
+539,3,Care & public services,en signatur,signature,ìtọwọ́bọ̀wé
+540,3,Care & public services,en tillatelse,permission,ìyọ̀ǹda
+541,3,Care & public services,et dokument,document,ìwé
+542,3,Care & public services,en kommune,municipality,ìjọba ìbílẹ̀
+543,3,Care & public services,en tjeneste,service,iṣẹ́ ìrànlọ́wọ́
+544,3,Care & public services,et bibliotek,library,ilé ìkàwé
+545,3,Care & public services,undersøke,examine,ṣàyẹ̀wò
+546,3,Care & public services,nyse,sneeze,sín
+547,3,Care & public services,puste,breathe,mí
+548,3,Care & public services,blø,bleed,ṣẹ̀jẹ̀
+549,3,Care & public services,kontakte,contact,kàn sí
+550,3,Care & public services,signere,sign,fọwọ́ sí
+551,3,Time & appointments,en uke,week,ọ̀sẹ̀
+552,3,Time & appointments,en måned,month,oṣù
+553,3,Time & appointments,en helg,weekend,ìparí ọ̀sẹ̀
+554,3,Time & appointments,en mandag,Monday,ọjọ́ Ajé
+555,3,Time & appointments,en tirsdag,Tuesday,ọjọ́ Ìṣẹ́gun
+556,3,Time & appointments,en onsdag,Wednesday,ọjọ́rú
+557,3,Time & appointments,en torsdag,Thursday,ọjọ́bọ̀
+558,3,Time & appointments,en fredag,Friday,ọjọ́ Ẹtì
+559,3,Time & appointments,en lørdag,Saturday,ọjọ́ Àbámẹ́ta
+560,3,Time & appointments,en søndag,Sunday,ọjọ́ Àìkú
+561,3,Time & appointments,en dato,date,ọjọ́
+562,3,Time & appointments,en kalender,calendar,kàlẹ́ńdà
+563,3,Time & appointments,en klokke,clock / watch,aago
+564,3,Time & appointments,et minutt,minute,ìṣẹ́jú
+565,3,Time & appointments,et sekund,second,ìṣẹ́jú-àáyá
+566,3,Time & appointments,en formiddag,late morning,ìyálẹ́ta
+567,3,Time & appointments,en ettermiddag,afternoon,ọ̀sán
+568,3,Time & appointments,en åpningstid,opening time / hours,àkókò ṣíṣí
+569,3,Time & appointments,en forsinkelse,delay,ìdádúró
+570,3,Time & appointments,tidlig,early,ní kùtùkùtù
+571,3,Time & appointments,sen / sent,late,pẹ́
+572,3,Time & appointments,åtte,eight,mẹ́jọ
+573,3,Time & appointments,ni,nine,mẹ́sàn
+574,3,Time & appointments,elleve,eleven,mọ́kànlá
+575,3,Time & appointments,tolv,twelve,méjìlá
+576,3,Practical actions,dra,go / leave,lọ
+577,3,Practical actions,ankomme,arrive,dé
+578,3,Practical actions,fortsette,continue,tẹ̀síwájú
+579,3,Practical actions,snu,turn around,yí padà
+580,3,Practical actions,svinge,turn (direction),yà
+581,3,Practical actions,krysse,cross,kojá
+582,3,Practical actions,passere,pass,kojá
+583,3,Practical actions,miste,lose,sọnù
+584,3,Practical actions,lete,look for,wá
+585,3,Practical actions,sjekke,check,ṣàyẹ̀wò
+586,3,Practical actions,bekrefte,confirm,jẹ́rìí sí
+587,3,Practical actions,avlyse,cancel,fagilé
+588,3,Practical actions,endre,change,yí padà
+589,3,Practical actions,ordne,arrange,ṣètò
+590,3,Practical actions,fylle,fill,kún
+591,3,Practical actions,levere,deliver,fi ránṣẹ́
+592,3,Practical actions,motta,receive,gbà
+593,3,Practical actions,beholde,keep,pa mọ́
+594,3,Practical actions,dele,share / divide,pín
+595,3,Practical actions,laste,load,kó
+596,3,Practical actions,trykke,press / print,tẹ̀
+597,3,Practical actions,lagre,save (data),fi pamọ́
+598,3,Practical actions,logge,log (in/out),wọlé tàbí jáde
+599,3,Practical actions,fungere,function,ṣiṣẹ́
+600,3,Practical actions,mangle,lack / be missing,kù
+601,4,Opinions & ideas,en mening,opinion,èrò
+602,4,Opinions & ideas,en tanke,thought,èrò
+603,4,Opinions & ideas,en idé,idea,èrò tuntun
+604,4,Opinions & ideas,et synspunkt,viewpoint,ojú ìwòye
+605,4,Opinions & ideas,et forslag,suggestion,àbá
+606,4,Opinions & ideas,et råd,advice,ìmọ̀ràn
+607,4,Opinions & ideas,et valg,choice,àṣàyàn
+608,4,Opinions & ideas,en beslutning,decision,ìpinnu
+609,4,Opinions & ideas,en vurdering,assessment,ìṣàyẹ̀wò
+610,4,Opinions & ideas,en diskusjon,discussion,ìjíròrò
+611,4,Opinions & ideas,et argument,argument,àríyànjiyàn
+612,4,Opinions & ideas,en påstand,claim,ọ̀rọ̀ tí a sọ
+613,4,Opinions & ideas,en oppfatning,view / belief,ìgbàgbọ́
+614,4,Opinions & ideas,tvil (en),doubt,iyèméjì
+615,4,Opinions & ideas,en sannhet,truth,òtítọ́
+616,4,Opinions & ideas,en løgn,lie,irọ́
+617,4,Opinions & ideas,et faktum,fact,òtítọ́
+618,4,Opinions & ideas,kunnskap (en),knowledge,ìmọ̀
+619,4,Opinions & ideas,forståelse (en),understanding,òye
+620,4,Opinions & ideas,en interesse,interest,ìfẹ́
+621,4,Opinions & ideas,tenke,think,ronú
+622,4,Opinions & ideas,vurdere,assess,ṣàyẹ̀wò
+623,4,Opinions & ideas,foreslå,suggest,dábàá
+624,4,Opinions & ideas,anbefale,recommend,ṣedúró
+625,4,Opinions & ideas,bestemme,decide,pinnu
+626,4,Feelings & reactions,en følelse,feeling,ìmọ̀lára
+627,4,Feelings & reactions,glede (en),joy,ayọ̀
+628,4,Feelings & reactions,sorg (en),grief,ìbànújẹ́
+629,4,Feelings & reactions,sinne (et),anger,ìbínú
+630,4,Feelings & reactions,frykt (en),fear,ìbẹ̀rù
+631,4,Feelings & reactions,et håp,hope,ìrètí
+632,4,Feelings & reactions,en skuffelse,disappointment,ìjákulẹ̀
+633,4,Feelings & reactions,en bekymring,worry,ìdààmú
+634,4,Feelings & reactions,en overraskelse,surprise,ìyàlẹ́nu
+635,4,Feelings & reactions,stolthet (en),pride,ìgbéraga
+636,4,Feelings & reactions,elske,love,fẹ́ràn
+637,4,Feelings & reactions,hate,hate,kórìíra
+638,4,Feelings & reactions,angre,regret,kábámọ̀
+639,4,Feelings & reactions,reagere,react,dáhùn
+640,4,Feelings & reactions,sint,angry,bínú
+641,4,Feelings & reactions,trist,sad,banújẹ́
+642,4,Feelings & reactions,fornøyd,pleased,ní ìtẹ́lọ́rùn
+643,4,Feelings & reactions,skuffet,disappointed,já kulẹ̀
+644,4,Feelings & reactions,bekymret,worried,dààmú
+645,4,Feelings & reactions,stolt,proud,gbéraga
+646,4,Feelings & reactions,spent,excited / tense,ní ìfojúsọ́nà
+647,4,Feelings & reactions,nervøs,nervous,bẹ̀rù
+648,4,Feelings & reactions,ensom,lonely,dá wà nìkan
+649,4,Feelings & reactions,lei,fed up / sad,sú
+650,4,Feelings & reactions,lettet,relieved,ní ìtura
+651,4,Reasons & results,en grunn,reason,ìdí
+652,4,Reasons & results,en årsak,cause,okùnfà
+653,4,Reasons & results,en virkning,effect,ipa
+654,4,Reasons & results,et resultat,result,àbájáde
+655,4,Reasons & results,en konsekvens,consequence,ìyọrísí
+656,4,Reasons & results,en sammenheng,connection,ìbáṣepọ̀
+657,4,Reasons & results,et formål,purpose,ète
+658,4,Reasons & results,et mål,goal,àfojúsùn
+659,4,Reasons & results,en løsning,solution,ojútùú
+660,4,Reasons & results,et problem,problem,ìṣòro
+661,4,Reasons & results,en utfordring,challenge,ìpenijà
+662,4,Reasons & results,en mulighet,possibility,àǹfààní
+663,4,Reasons & results,en fordel,advantage,àǹfààní
+664,4,Reasons & results,en ulempe,drawback,àléébù
+665,4,Reasons & results,et behov,need,àìní
+666,4,Reasons & results,et krav,requirement,ìbéèrè
+667,4,Reasons & results,en betingelse,condition,ipò
+668,4,Reasons & results,en risiko,risk,ewu
+669,4,Reasons & results,en feil,mistake,àṣìṣe
+670,4,Reasons & results,en suksess,success,àṣeyọrí
+671,4,Reasons & results,derfor,therefore,nítorí náà
+672,4,Reasons & results,dermed,thus,nípa bẹ́ẹ̀
+673,4,Reasons & results,likevel,nevertheless,síbẹ̀síbẹ̀
+674,4,Reasons & results,altså,so / thus,nítorí náà
+675,4,Reasons & results,nemlig,you see / namely,nítorí pé
+676,4,Comparing & qualifying,forskjellig,different,yàtọ̀
+677,4,Comparing & qualifying,lik,similar,jọ
+678,4,Comparing & qualifying,enkel,simple,rọrùn
+679,4,Comparing & qualifying,komplisert,complex,díjú
+680,4,Comparing & qualifying,vanlig,usual,déédéé
+681,4,Comparing & qualifying,uvanlig,unusual,àjèjì
+682,4,Comparing & qualifying,spesiell,special,àkànṣe
+683,4,Comparing & qualifying,typisk,typical,déédéé
+684,4,Comparing & qualifying,normal,normal,déédéé
+685,4,Comparing & qualifying,mulig,possible,ṣeéṣe
+686,4,Comparing & qualifying,umulig,impossible,kò ṣeéṣe
+687,4,Comparing & qualifying,nødvendig,necessary,pọn dandan
+688,4,Comparing & qualifying,unødvendig,unnecessary,kò pọn dandan
+689,4,Comparing & qualifying,sann,true,òtítọ́
+690,4,Comparing & qualifying,falsk,false,èké
+691,4,Comparing & qualifying,rettferdig,fair,òdodo
+692,4,Comparing & qualifying,urettferdig,unfair,àìṣòdodo
+693,4,Comparing & qualifying,positiv,positive,rere
+694,4,Comparing & qualifying,negativ,negative,búburú
+695,4,Comparing & qualifying,konkret,concrete,pàtó
+696,4,Comparing & qualifying,abstrakt,abstract,àìfojúrí
+697,4,Comparing & qualifying,alvorlig,serious,tó burú
+698,4,Comparing & qualifying,mild,mild,rírọ̀
+699,4,Comparing & qualifying,omfattende,extensive,gbòòrò
+700,4,Comparing & qualifying,begrenset,limited,ní ìdíwọ̀n
+701,4,Change & development,en endring,change,ìyípadà
+702,4,Change & development,en utvikling,development,ìdàgbàsókè
+703,4,Change & development,en vekst,growth,ìdàgbà
+704,4,Change & development,en økning,increase,ìpọ̀sí
+705,4,Change & development,en nedgang,decline,ìdínkù
+706,4,Change & development,en begynnelse,beginning,ìbẹ̀rẹ̀
+707,4,Change & development,en slutt,end,òpin
+708,4,Change & development,en fremtid,future,ọjọ́ iwájú
+709,4,Change & development,en fortid,past,ìgbà àtijọ́
+710,4,Change & development,en periode,period,àkókò
+711,4,Change & development,en prosess,process,ìlànà
+712,4,Change & development,utvikle,develop,mú dàgbà
+713,4,Change & development,vokse,grow,dàgbà
+714,4,Change & development,øke,increase,pọ̀ sí i
+715,4,Change & development,redusere,reduce,dín kù
+716,4,Change & development,forbedre,improve,mú dára sí i
+717,4,Change & development,forverre,worsen,burú sí i
+718,4,Change & development,skape,create,dá
+719,4,Change & development,bygge,build,kọ́
+720,4,Change & development,ødelegge,destroy,pa run
+721,4,Change & development,forsvinne,disappear,pòórá
+722,4,Change & development,oppstå,arise,yọ
+723,4,Change & development,vedvare,persist,dúró pé
+724,4,Change & development,bevare,preserve,pa mọ́
+725,4,Change & development,påvirke,influence,ní ipa lórí
+726,4,Relationships & trust,et forhold,relationship,ìbáṣepọ̀
+727,4,Relationships & trust,en relasjon,relation,ìbáṣepọ̀
+728,4,Relationships & trust,et vennskap,friendship,ìbáṣepọ̀ ọ̀rẹ́
+729,4,Relationships & trust,kjærlighet (en),love,ìfẹ́
+730,4,Relationships & trust,tillit (en),trust,ìgbẹ́kẹ̀lé
+731,4,Relationships & trust,respekt (en),respect,ọ̀wọ̀
+732,4,Relationships & trust,trygghet (en),security,ààbò
+733,4,Relationships & trust,en konflikt,conflict,ìjà
+734,4,Relationships & trust,en krangel,quarrel,ìjà
+735,4,Relationships & trust,enighet (en),agreement,ìṣọ̀kan
+736,4,Relationships & trust,uenighet (en),disagreement,àìṣọ̀kan
+737,4,Relationships & trust,et fellesskap,community,àwùjọ
+738,4,Relationships & trust,et samarbeid,cooperation,ìfọwọ́sowọ́pọ̀
+739,4,Relationships & trust,en kontakt,contact,ìbáṣepọ̀
+740,4,Relationships & trust,en samtalepartner,conversation partner,ẹni tí a ń bá sọ̀rọ̀
+741,4,Relationships & trust,stole [på],trust,gbẹ́kẹ̀lé
+742,4,Relationships & trust,respektere,respect,bọ̀wọ̀ fún
+743,4,Relationships & trust,støtte,support,ṣe àtìlẹ́yìn
+744,4,Relationships & trust,tilgi,forgive,dárí jì
+745,4,Relationships & trust,krangle,quarrel,jà
+746,4,Relationships & trust,diskutere,discuss,jíròrò
+747,4,Relationships & trust,love,promise,ṣèlérí
+748,4,Relationships & trust,lytte [til],listen [to],fetí sí
+749,4,Relationships & trust,akseptere,accept,gbà
+750,4,Relationships & trust,nekte,refuse,kọ̀
+751,4,Explaining & describing,beskrive,describe,ṣàpèjúwe
+752,4,Explaining & describing,nevne,mention,dárúkọ
+753,4,Explaining & describing,bety,mean,túmọ̀ sí
+754,4,Explaining & describing,angå,concern,kan
+755,4,Explaining & describing,uttrykke,express,sọ jáde
+756,4,Explaining & describing,vise,show,fi hàn
+757,4,Explaining & describing,peke,point,tọ́ka
+758,4,Explaining & describing,oppdage,discover,ṣàwárí
+759,4,Explaining & describing,merke,notice,ṣàkíyèsí
+760,4,Explaining & describing,innse,realise,mọ̀
+761,4,Explaining & describing,anta,assume,rò pé
+762,4,Explaining & describing,påstå,claim,sọ pé
+763,4,Explaining & describing,begrunne,justify,ṣàlàyé ìdí
+764,4,Explaining & describing,bevise,prove,fi hàn pé ó jẹ́ òtítọ́
+765,4,Explaining & describing,overveie,consider,ronú nípa
+766,4,Explaining & describing,løse,solve,yanjú
+767,4,Explaining & describing,oppnå,achieve,ṣe àṣeyọrí
+768,4,Explaining & describing,unngå,avoid,yẹra fún
+769,4,Explaining & describing,tillate,allow,gbà láàyè
+770,4,Explaining & describing,forby,forbid,kọ̀
+771,4,Explaining & describing,kreve,require,béèrè
+772,4,Explaining & describing,gjelde,apply / concern,kan
+773,4,Explaining & describing,inneholde,contain,ní nínú
+774,4,Explaining & describing,avhenge [av],depend [on],dá lórí
+775,4,Explaining & describing,passe,fit / suit,bá mu
+776,4,Nuance & connections,dessuten,besides,pẹ̀lú
+777,4,Nuance & connections,derimot,by contrast,ní ìhà kejì
+778,4,Nuance & connections,imidlertid,however,síbẹ̀
+779,4,Nuance & connections,siden,since,láti ìgbà tí
+780,4,Nuance & connections,skjønt,although,bí ó tilẹ̀ jẹ́ pé
+781,4,Nuance & connections,enten,either,bóyá
+782,4,Nuance & connections,både,both,àti ... àti
+783,4,Nuance & connections,verken,neither,kì í ṣe ... tàbí
+784,4,Nuance & connections,ellers,otherwise,bí bẹ́ẹ̀ kọ́
+785,4,Nuance & connections,særlig,especially,pàápàá
+786,4,Nuance & connections,spesielt,especially,pàápàá
+787,4,Nuance & connections,nesten,almost,fẹ́rẹ̀ẹ́
+788,4,Nuance & connections,ganske,quite,díẹ̀
+789,4,Nuance & connections,helt,completely,pátápátá
+790,4,Nuance & connections,delvis,partly,ní apá kan
+791,4,Nuance & connections,omtrent,approximately,ní ìwọ̀n
+792,4,Nuance & connections,akkurat,exactly,gẹ́lẹ́
+793,4,Nuance & connections,faktisk,actually,ní ti gidi
+794,4,Nuance & connections,egentlig,really / actually,ní ti gidi
+795,4,Nuance & connections,sannsynligvis,probably,bóyá
+796,4,Nuance & connections,vanligvis,usually,nígbà púpọ̀
+797,4,Nuance & connections,fortsatt,still,síbẹ̀
+798,4,Nuance & connections,stadig,continually,nígbà gbogbo
+799,4,Nuance & connections,nettopp,just / precisely,gẹ́lẹ́
+800,4,Nuance & connections,endelig,finally,níkẹyìn
+801,5,Society & public life,et samfunn,society,àwùjọ
+802,5,Society & public life,et land,country,orílẹ̀-èdè
+803,5,Society & public life,en stat,state,ìjọba
+804,5,Society & public life,en by,city / town,ìlú
+805,5,Society & public life,en bygd,village,abúlé
+806,5,Society & public life,et folk,people / nation,àwọn ènìyàn
+807,5,Society & public life,en befolkning,population,iye àwọn ènìyàn
+808,5,Society & public life,en innbygger,resident,olùgbé
+809,5,Society & public life,en borger,citizen,ọmọ orílẹ̀-èdè
+810,5,Society & public life,en regjering,government,ìjọba
+811,5,Society & public life,et parti,political party,ẹgbẹ́ olóṣèlú
+812,5,Society & public life,en politiker,politician,olóṣèlú
+813,5,Society & public life,politikk (en),politics,ìṣèlú
+814,5,Society & public life,et demokrati,democracy,ìjọba tí àwọn ènìyàn ń yàn
+815,5,Society & public life,en lov,law,òfin
+816,5,Society & public life,en rettighet,right,ẹ̀tọ́
+817,5,Society & public life,en plikt,duty,ojúṣe
+818,5,Society & public life,frihet (en),freedom,òmìnira
+819,5,Society & public life,likhet (en),equality,ìdọ́gba
+820,5,Society & public life,økonomi (en),economy,ọrọ̀ ajé
+821,5,Society & public life,en skatt,tax,owó orí
+822,5,Society & public life,en grense,border,ààlà
+823,5,Society & public life,en krig,war,ogun
+824,5,Society & public life,fred (en),peace,àlàáfíà
+825,5,Society & public life,makt (en),power,agbára
+826,5,News & information,en nyhet,news item,ìròyìn
+827,5,News & information,en avis,newspaper,ìwé ìròyìn
+828,5,News & information,en journalist,journalist,oníròyìn
+829,5,News & information,en artikkel,article,àpilẹ̀kọ
+830,5,News & information,en overskrift,headline,àkọlé
+831,5,News & information,en rapport,report,ìròyìn
+832,5,News & information,en kilde,source,orísun
+833,5,News & information,informasjon (en),information,ìfitónilétí
+834,5,News & information,en opplysning,detail / fact,àlàyé
+835,5,News & information,en hendelse,event,ìṣẹ̀lẹ̀
+836,5,News & information,en situasjon,situation,ipò
+837,5,News & information,en sak,matter / case,ọ̀rọ̀
+838,5,News & information,et tema,topic,kókó ọ̀rọ̀
+839,5,News & information,en debatt,debate,ìjíròrò
+840,5,News & information,et intervju,interview,ìfọ̀rọ̀wánilẹ́nuwò
+841,5,News & information,et bilde,picture,àwòrán
+842,5,News & information,en video,video,fídíò
+843,5,News & information,en lyd,sound,ohùn
+844,5,News & information,en kanal,channel,ikanni
+845,5,News & information,en melding,message,ìránṣẹ́
+846,5,News & information,en undersøkelse,survey,ìwádìí
+847,5,News & information,forskning (en),research,ìwádìí
+848,5,News & information,vitenskap (en),science,ìmọ̀ sáyẹ́ǹsì
+849,5,News & information,statistikk (en),statistics,ìṣirò
+850,5,News & information,et bevis,evidence,ẹ̀rí
+851,5,Technology & digital life,teknologi (en),technology,ìmọ̀ ẹ̀rọ
+852,5,Technology & digital life,internett (et),internet,íńtánẹ́ẹ̀tì
+853,5,Technology & digital life,et nett,network,nẹ́tíwọ́ọ̀kì
+854,5,Technology & digital life,en nettside,web page,ojúewé ayélujára
+855,5,Technology & digital life,en skjerm,screen,ojú ẹ̀rọ
+856,5,Technology & digital life,et tastatur,keyboard,pátákó ìtẹ̀wé
+857,5,Technology & digital life,en skriver,printer,ẹ̀rọ ìtẹ̀wé
+858,5,Technology & digital life,en fil,file,fáìlì
+859,5,Technology & digital life,en mappe,folder,àpò ìwé
+860,5,Technology & digital life,et program,program,ètò
+861,5,Technology & digital life,en app,app,ápù
+862,5,Technology & digital life,et passord,password,ọ̀rọ̀ aṣínà
+863,5,Technology & digital life,en bruker,user,olùlò
+864,5,Technology & digital life,en lenke,link,ìjápọ̀
+865,5,Technology & digital life,en knapp,button,bọ́tìnnì
+866,5,Technology & digital life,et batteri,battery,bátìrì
+867,5,Technology & digital life,en lader,charger,ẹ̀rọ ìgbà agbára
+868,5,Technology & digital life,strøm (en),electricity,iná mànàmáná
+869,5,Technology & digital life,en kabel,cable,okùn
+870,5,Technology & digital life,en maskin,machine,ẹ̀rọ
+871,5,Technology & digital life,en motor,engine,ẹ́ńjìnnì
+872,5,Technology & digital life,en funksjon,function,iṣẹ́
+873,5,Technology & digital life,et system,system,ètò
+874,5,Technology & digital life,sikkerhet (en),security,ààbò
+875,5,Technology & digital life,et verktøy,tool,ohun èlò
+876,5,Nature & landscape,natur (en),nature,ìṣẹ̀dá
+877,5,Nature & landscape,et miljø,environment,àyíká
+878,5,Nature & landscape,et fjell,mountain,òkè
+879,5,Nature & landscape,en skog,forest,igbó
+880,5,Nature & landscape,en innsjø,lake,adágún
+881,5,Nature & landscape,en elv,river,odò
+882,5,Nature & landscape,et hav,ocean,òkun
+883,5,Nature & landscape,en sjø,sea / lake,òkun
+884,5,Nature & landscape,en fjord,fjord,ọ̀nà omi láàárín òkè
+885,5,Nature & landscape,en øy,island,erékùṣù
+886,5,Nature & landscape,en strand,beach,etí òkun
+887,5,Nature & landscape,en dal,valley,àfonífojì
+888,5,Nature & landscape,en bakke,hill / slope,òkè kékeré
+889,5,Nature & landscape,en stein,stone,òkúta
+890,5,Nature & landscape,jord (en),earth / soil,ilẹ̀
+891,5,Nature & landscape,en plante,plant,ohun ọ̀gbìn
+892,5,Nature & landscape,en blomst,flower,òdòdó
+893,5,Nature & landscape,et blad,leaf,ewé
+894,5,Nature & landscape,en rot,root,gbòngbò
+895,5,Nature & landscape,gress (et),grass,koríko
+896,5,Nature & landscape,en hund,dog,ajá
+897,5,Nature & landscape,en katt,cat,ológbò
+898,5,Nature & landscape,en fugl,bird,ẹyẹ
+899,5,Nature & landscape,en hest,horse,ẹṣin
+900,5,Nature & landscape,et insekt,insect,kòkòrò
+901,5,Weather & seasons,vær (et),weather,ojú ọjọ́
+902,5,Weather & seasons,klima (et),climate,ojú ọjọ́ ìgbà pípẹ́
+903,5,Weather & seasons,en sol,sun,oòrùn
+904,5,Weather & seasons,en måne,moon,òṣùpá
+905,5,Weather & seasons,en himmel,sky,ọ̀run
+906,5,Weather & seasons,en sky,cloud,ìkùùkuu
+907,5,Weather & seasons,regn (et),rain,òjò
+908,5,Weather & seasons,snø (en),snow,òjò dídì
+909,5,Weather & seasons,vind (en),wind,afẹ́fẹ́
+910,5,Weather & seasons,en storm,storm,ìjì
+911,5,Weather & seasons,tåke (en),fog,ìkùùkuu
+912,5,Weather & seasons,is (en),ice,yìnyín
+913,5,Weather & seasons,en temperatur,temperature,ìwọ̀n ooru
+914,5,Weather & seasons,en grad,degree,ìpele
+915,5,Weather & seasons,en vår,spring,ìgbà ìrúwé
+916,5,Weather & seasons,en sommer,summer,ìgbà ẹ̀ẹ̀rùn
+917,5,Weather & seasons,en høst,autumn,ìgbà ìkórè
+918,5,Weather & seasons,en vinter,winter,ìgbà òtútù
+919,5,Weather & seasons,en årstid,season,ìgbà ọdún
+920,5,Weather & seasons,et lys,light,ìmọ́lẹ̀
+921,5,Weather & seasons,mørke (et),darkness,òkùnkùn
+922,5,Weather & seasons,regne,rain,rọ̀
+923,5,Weather & seasons,smelte,melt,yọ́
+924,5,Weather & seasons,blåse,blow,fẹ́
+925,5,Weather & seasons,fryse,freeze / feel cold,dì
+926,5,Culture & leisure,en kultur,culture,àṣà
+927,5,Culture & leisure,en historie,history / story,ìtàn
+928,5,Culture & leisure,en tradisjon,tradition,àṣà ìbílẹ̀
+929,5,Culture & leisure,en religion,religion,ẹ̀sìn
+930,5,Culture & leisure,kunst (en),art,iṣẹ́ ọnà
+931,5,Culture & leisure,musikk (en),music,orin
+932,5,Culture & leisure,en sang,song,orin
+933,5,Culture & leisure,en film,film,fíìmù
+934,5,Culture & leisure,et teater,theatre,ilé ìṣeré
+935,5,Culture & leisure,et museum,museum,ilé ìṣàfihàn
+936,5,Culture & leisure,en konsert,concert,ìpàdé orin
+937,5,Culture & leisure,en festival,festival,àjọyọ̀
+938,5,Culture & leisure,en fest,party,àríyá
+939,5,Culture & leisure,en bursdag,birthday,ọjọ́ ìbí
+940,5,Culture & leisure,en gave,gift,ẹ̀bùn
+941,5,Culture & leisure,en lek,play / game,eré
+942,5,Culture & leisure,et spill,game,eré
+943,5,Culture & leisure,sport (en),sport,eré ìdárayá
+944,5,Culture & leisure,idrett (en),sport / athletics,eré ìdárayá
+945,5,Culture & leisure,en kamp,match / struggle,ìdíje
+946,5,Culture & leisure,et lag,team,ẹgbẹ́
+947,5,Culture & leisure,en hobby,hobby,eré ìfẹ́
+948,5,Culture & leisure,synge,sing,kọrin
+949,5,Culture & leisure,danse,dance,jó
+950,5,Culture & leisure,tegne,draw,ya àwòrán
+951,5,Broader everyday actions,delta,participate,kópa
+952,5,Broader everyday actions,bidra,contribute,ṣe àfikún
+953,5,Broader everyday actions,stemme,vote,dìbò
+954,5,Broader everyday actions,representere,represent,ṣojú
+955,5,Broader everyday actions,organisere,organise,ṣètò
+956,5,Broader everyday actions,arrangere,arrange,ṣètò
+957,5,Broader everyday actions,informere,inform,sọ fún
+958,5,Broader everyday actions,publisere,publish,tẹ̀ jáde
+959,5,Broader everyday actions,melde,report / notify,ròyìn
+960,5,Broader everyday actions,oppdatere,update,ṣe àtúnṣe
+961,5,Broader everyday actions,installere,install,fi sórí ẹ̀rọ
+962,5,Broader everyday actions,koble,connect,so pọ̀
+963,5,Broader everyday actions,slette,delete,pa rẹ́
+964,5,Broader everyday actions,beskytte,protect,dáàbò bò
+965,5,Broader everyday actions,forurense,pollute,ba àyíká jẹ́
+966,5,Broader everyday actions,sortere,sort,yà sọ́tọ̀
+967,5,Broader everyday actions,kaste,throw,jù
+968,5,Broader everyday actions,plukke,pick,mú
+969,5,Broader everyday actions,fange,catch,mú
+970,5,Broader everyday actions,mate,feed,bọ́
+971,5,Broader everyday actions,svømme,swim,wẹ̀
+972,5,Broader everyday actions,klatre,climb,gun
+973,5,Broader everyday actions,sykle,cycle,gun kẹ̀kẹ́
+974,5,Broader everyday actions,fotografere,photograph,ya fọ́tò
+975,5,Broader everyday actions,feire,celebrate,ṣe àjọyọ̀
+976,5,Wider descriptions,offentlig,public,ti gbogbo ènìyàn
+977,5,Wider descriptions,privat,private,ti ara ẹni
+978,5,Wider descriptions,lokal,local,ti agbègbè
+979,5,Wider descriptions,nasjonal,national,ti orílẹ̀-èdè
+980,5,Wider descriptions,internasjonal,international,ti àgbáyé
+981,5,Wider descriptions,politisk,political,ti ìṣèlú
+982,5,Wider descriptions,økonomisk,economic,ti ọrọ̀ ajé
+983,5,Wider descriptions,digital,digital,ti ẹ̀rọ
+984,5,Wider descriptions,teknisk,technical,ti ìmọ̀ ẹ̀rọ
+985,5,Wider descriptions,moderne,modern,òde òní
+986,5,Wider descriptions,naturlig,natural,ti ìṣẹ̀dá
+987,5,Wider descriptions,kunstig,artificial,àtọwọ́dá
+988,5,Wider descriptions,miljøvennlig,eco-friendly,tó dáa fún àyíká
+989,5,Wider descriptions,farlig,dangerous,léwu
+990,5,Wider descriptions,trygg,safe,láìléwu
+991,5,Wider descriptions,vakker,beautiful,lẹ́wà
+992,5,Wider descriptions,mørk,dark,ṣókùnkùn
+993,5,Wider descriptions,klar,clear,kedere
+994,5,Wider descriptions,fersk,fresh,tuntun
+995,5,Wider descriptions,moden,ripe,pọ́n
+996,5,Wider descriptions,levende,alive,láàyè
+997,5,Wider descriptions,død,dead,òkú
+998,5,Wider descriptions,fri,free,ní òmìnira
+999,5,Wider descriptions,felles,shared,ti gbogbo ènìyàn
+1000,5,Wider descriptions,populær,popular,gbajúmọ̀

@@ -1,0 +1,1001 @@
+study_number,filename,yoruba,spoken_text
+1,001_emi.ogg,èmi,èmi.
+2,002_iwo.ogg,ìwọ,ìwọ.
+3,003_o.ogg,ó,ó.
+4,004_oun.ogg,òun,òun.
+5,005_awa.ogg,àwa,àwa.
+6,006_oun.ogg,òun,òun.
+7,007_awon.ogg,àwọn,àwọn.
+8,008_eyin.ogg,ẹ̀yin,ẹ̀yin.
+9,009_mi.ogg,mí,mí.
+10,010_o.ogg,ọ,ọ.
+11,011_wa.ogg,wa,wa.
+12,012_won.ogg,wọn,wọn.
+13,013_ara_eni.ogg,ara ẹni,ara ẹni.
+14,014_oun.ogg,òun,òun.
+15,015_oun.ogg,òun,òun.
+16,016_a.ogg,a,a.
+17,017_mi.ogg,mi,mi.
+18,018_re.ogg,rẹ,rẹ.
+19,019_re.ogg,rẹ̀,rẹ̀.
+20,020_re.ogg,rẹ̀,rẹ̀.
+21,021_wa.ogg,wa,wa.
+22,022_yin.ogg,yín,yín.
+23,023_tire.ogg,tirẹ̀,tirẹ̀.
+24,024_funra_eni.ogg,fúnra ẹni,fúnra ẹni.
+25,025_ara_won.ogg,ara wọn,ara wọn.
+26,026_ki_ni.ogg,kí ni,kí ni.
+27,027_nibo.ogg,níbo,níbo.
+28,028_ta_ni.ogg,ta ni,ta ni.
+29,029_ki_lo_de.ogg,kí ló dé,kí ló dé.
+30,030_bawo.ogg,báwo,báwo.
+31,031_nigba_wo.ogg,nígbà wo,nígbà wo.
+32,032_ewo.ogg,èwo,èwo.
+33,033_die.ogg,díẹ̀,díẹ̀.
+34,034_nnkan_kan.ogg,nǹkan kan,nǹkan kan.
+35,035_gbogbo.ogg,gbogbo,gbogbo.
+36,036_ko_si_enikan.ogg,kò sí ẹnìkan,kò sí ẹnìkan.
+37,037_ko_si_nnkan.ogg,kò sí nǹkan,kò sí nǹkan.
+38,038_olukuluku.ogg,olúkúlùkù,olúkúlùkù.
+39,039_iyen.ogg,ìyẹn,ìyẹn.
+40,040_eyi.ogg,èyí,èyí.
+41,041_miiran.ogg,mìíràn,mìíràn.
+42,042_kan_naa.ogg,kan náà,kan náà.
+43,043_mejeeji.ogg,méjèèjì,méjèèjì.
+44,044_pupo.ogg,"púpọ̀ → púpọ̀ sí i, púpọ̀ jùlọ","púpọ̀, púpọ̀ sí i, púpọ̀ jùlọ."
+45,045_pupo.ogg,"púpọ̀ → púpọ̀ sí i, èyí tó pọ̀ jù","púpọ̀, púpọ̀ sí i, èyí tó pọ̀ jù."
+46,046_die.ogg,díẹ̀,díẹ̀.
+47,047_afikun.ogg,àfikún,àfikún.
+48,048_idaji.ogg,ìdajì,ìdajì.
+49,049_odo.ogg,òdo,òdo.
+50,050_to.ogg,tó,tó.
+51,051_je.ogg,jẹ́,jẹ́.
+52,052_ni.ogg,ní,ní.
+53,053_le.ogg,lè,lè.
+54,054_fe.ogg,fẹ́,fẹ́.
+55,055_yoo.ogg,yóò,yóò.
+56,056_gbodo.ogg,gbọdọ̀,gbọdọ̀.
+57,057_se.ogg,ṣe,ṣe.
+58,058_so.ogg,sọ,sọ.
+59,059_lo.ogg,lọ,lọ.
+60,060_wa.ogg,wá,wá.
+61,061_ri.ogg,rí,rí.
+62,062_mo.ogg,mọ̀,mọ̀.
+63,063_mu.ogg,mú,mú.
+64,064_gba.ogg,gba,gba.
+65,065_di.ogg,di,di.
+66,066_je_ki.ogg,jẹ́ kí,jẹ́ kí.
+67,067_fun.ogg,fún,fún.
+68,068_gbagbo.ogg,gbàgbọ́,gbàgbọ́.
+69,069_nilo.ogg,nílò,nílò.
+70,070_tumo_si.ogg,túmọ̀ sí,túmọ̀ sí.
+71,071_soro.ogg,sọ̀rọ̀,sọ̀rọ̀.
+72,072_feran.ogg,fẹ́ràn,fẹ́ràn.
+73,073_ri.ogg,rí,rí.
+74,074_duro.ogg,dúró,dúró.
+75,075_gbo.ogg,gbọ́,gbọ́.
+76,076_mo.ogg,mọ̀,mọ̀.
+77,077_ran_lowo.ogg,ràn lọ́wọ́,ràn lọ́wọ́.
+78,078_ye.ogg,yé,yé.
+79,079_sele.ogg,ṣẹlẹ̀,ṣẹlẹ̀.
+80,080_n_je.ogg,ń jẹ́,ń jẹ́.
+81,081_di_mu.ogg,di mú,di mú.
+82,082_ranti.ogg,rántí,rántí.
+83,083_so_fun.ogg,sọ fún,sọ fún.
+84,084_duro_de.ogg,dúró de,dúró de.
+85,085_ro.ogg,rò,rò.
+86,086_se_e.ogg,ṣe é,ṣe é.
+87,087_ni_imolara.ogg,ní ìmọ̀lára,ní ìmọ̀lára.
+88,088_ni_ireti.ogg,ní ìrètí,ní ìrètí.
+89,089_da_bi.ogg,dà bí,dà bí.
+90,090_gbiyanju.ogg,gbìyànjú,gbìyànjú.
+91,091_lo.ogg,lò,lò.
+92,092_beere.ogg,béèrè,béèrè.
+93,093_dahun.ogg,dáhùn,dáhùn.
+94,094_gbe.ogg,gbé,gbé.
+95,095_jeun.ogg,jẹun,jẹun.
+96,096_mu.ogg,mu,mu.
+97,097_sun.ogg,sùn,sùn.
+98,098_ka.ogg,kà,kà.
+99,099_ko.ogg,kọ,kọ.
+100,100_ko.ogg,kọ́,kọ́.
+101,101_ko.ogg,kò,kò.
+102,102_ati.ogg,àti,àti.
+103,103_lati.ogg,láti,láti.
+104,104_pe.ogg,pé,pé.
+105,105_ti.ogg,tí,tí.
+106,106_sugbon.ogg,ṣùgbọ́n,ṣùgbọ́n.
+107,107_tabi.ogg,tàbí,tàbí.
+108,108_ti.ogg,tí,tí.
+109,109_nitori.ogg,nítorí,nítorí.
+110,110_nitori_naa.ogg,nítorí náà,nítorí náà.
+111,111_pelu.ogg,pẹ̀lú,pẹ̀lú.
+112,112_nikan.ogg,nìkan,nìkan.
+113,113_beeni.ogg,bẹ́ẹ̀ni,bẹ́ẹ̀ni.
+114,114_daadaa.ogg,dáadáa,dáadáa.
+115,115_boya.ogg,bóyá,bóyá.
+116,116_kaka.ogg,kàkà,kàkà.
+117,117_ju.ogg,ju,ju.
+118,118_nigba_ti.ogg,nígbà tí,nígbà tí.
+119,119_dajudaju.ogg,dájúdájú,dájúdájú.
+120,120_beeni.ogg,bẹ́ẹ̀ni,bẹ́ẹ̀ni.
+121,121_beeko.ogg,bẹ́ẹ̀kọ́,bẹ́ẹ̀kọ́.
+122,122_e_nle.ogg,Ẹ ǹlẹ́,Ẹ ǹlẹ́.
+123,123_e_se.ogg,ẹ ṣé,ẹ ṣé.
+124,124_e_ma_binu.ogg,ẹ má bínú,ẹ má bínú.
+125,125_tayotayo.ogg,tayọ̀tayọ̀,tayọ̀tayọ̀.
+126,126_ninu.ogg,nínú,nínú.
+127,127_lori.ogg,lórí,lórí.
+128,128_si.ogg,sí,sí.
+129,129_pelu.ogg,pẹ̀lú,pẹ̀lú.
+130,130_fun.ogg,fún,fún.
+131,131_ti.ogg,ti,ti.
+132,132_nipa.ogg,nípa,nípa.
+133,133_lati.ogg,láti,láti.
+134,134_leyin.ogg,lẹ́yìn,lẹ́yìn.
+135,135_ni_egbe.ogg,ní ẹ̀gbẹ́,ní ẹ̀gbẹ́.
+136,136_loke.ogg,lókè,lókè.
+137,137_saaju.ogg,ṣáájú,ṣáájú.
+138,138_si_iha.ogg,sí ìhà,sí ìhà.
+139,139_laisi.ogg,láìsí,láìsí.
+140,140_labe.ogg,lábẹ́,lábẹ́.
+141,141_ni_odo.ogg,ní ọ̀dọ̀,ní ọ̀dọ̀.
+142,142_laaarin.ogg,láàárín,láàárín.
+143,143_nibi.ogg,níbí,níbí.
+144,144_nibe.ogg,níbẹ̀,níbẹ̀.
+145,145_jade.ogg,jáde,jáde.
+146,146_wole.ogg,wọlé,wọlé.
+147,147_soke.ogg,sókè,sókè.
+148,148_sile.ogg,sílẹ̀,sílẹ̀.
+149,149_pada.ogg,padà,padà.
+150,150_sile.ogg,sílé,sílé.
+151,151_bayii.ogg,báyìí,báyìí.
+152,152_nigba_naa.ogg,nígbà náà,nígbà náà.
+153,153_leekan_si_i.ogg,lẹ́ẹ̀kan sí i,lẹ́ẹ̀kan sí i.
+154,154_lailai.ogg,láíláí,láíláí.
+155,155_nigba_gbogbo.ogg,nígbà gbogbo,nígbà gbogbo.
+156,156_laipe.ogg,láìpẹ́,láìpẹ́.
+157,157_fun_igba_pipe.ogg,fún ìgbà pípẹ́,fún ìgbà pípẹ́.
+158,158_nigba_pupo.ogg,nígbà púpọ̀,nígbà púpọ̀.
+159,159_ti.ogg,ti,ti.
+160,160_sibe.ogg,síbẹ̀,síbẹ̀.
+161,161_ojo.ogg,ọjọ́,ọjọ́.
+162,162_odun.ogg,ọdún,ọdún.
+163,163_akoko.ogg,àkókò,àkókò.
+164,164_igba_kan.ogg,ìgbà kan,ìgbà kan.
+165,165_owuro.ogg,òwúrọ̀,òwúrọ̀.
+166,166_irole.ogg,ìrọ̀lẹ́,ìrọ̀lẹ́.
+167,167_oru.ogg,òru,òru.
+168,168_okan.ogg,ọ̀kan,ọ̀kan.
+169,169_meji.ogg,méjì,méjì.
+170,170_meta.ogg,mẹ́ta,mẹ́ta.
+171,171_merin.ogg,mẹ́rin,mẹ́rin.
+172,172_marun.ogg,márùn,márùn.
+173,173_mefa.ogg,mẹ́fà,mẹ́fà.
+174,174_meje.ogg,méje,méje.
+175,175_mewaa.ogg,mẹ́wàá,mẹ́wàá.
+176,176_dara.ogg,dára,dára.
+177,177_dara.ogg,dára,dára.
+178,178_nla.ogg,ńlá,ńlá.
+179,179_kekere.ogg,kékeré,kékeré.
+180,180_tuntun.ogg,tuntun,tuntun.
+181,181_atijo.ogg,àtijọ́,àtijọ́.
+182,182_pataki.ogg,pàtàkì,pàtàkì.
+183,183_to_to.ogg,tó tọ́,tó tọ́.
+184,184_nira.ogg,nira,nira.
+185,185_rorun.ogg,rọrùn,rọrùn.
+186,186_inu_didun.ogg,inú dídùn,inú dídùn.
+187,187_beru.ogg,bẹ̀rù,bẹ̀rù.
+188,188_daju.ogg,dájú,dájú.
+189,189_pari.ogg,parí,parí.
+190,190_pupo.ogg,púpọ̀,púpọ̀.
+191,191_omo.ogg,ọmọ,ọmọ.
+192,192_ore.ogg,ọ̀rẹ́,ọ̀rẹ́.
+193,193_oruko.ogg,orúkọ,orúkọ.
+194,194_ibi.ogg,ibi,ibi.
+195,195_nnkan.ogg,nǹkan,nǹkan.
+196,196_ibeere.ogg,ìbéèrè,ìbéèrè.
+197,197_ile.ogg,ilé,ilé.
+198,198_ise.ogg,iṣẹ́,iṣẹ́.
+199,199_ounje.ogg,oúnjẹ,oúnjẹ.
+200,200_omi.ogg,omi,omi.
+201,201_sise.ogg,ṣiṣẹ́,ṣiṣẹ́.
+202,202_se.ogg,ṣe,ṣe.
+203,203_ra.ogg,rà,rà.
+204,204_san.ogg,san,san.
+205,205_si.ogg,ṣí,ṣí.
+206,206_ti.ogg,tì,tì.
+207,207_bere.ogg,bẹ̀rẹ̀,bẹ̀rẹ̀.
+208,208_pari.ogg,parí,parí.
+209,209_fo.ogg,fọ,fọ.
+210,210_tun_se.ogg,tún ṣe,tún ṣe.
+211,211_pe.ogg,pe,pe.
+212,212_ran.ogg,rán,rán.
+213,213_pade.ogg,pàdé,pàdé.
+214,214_bewo.ogg,bẹ̀wò,bẹ̀wò.
+215,215_sere.ogg,ṣeré,ṣeré.
+216,216_sere.ogg,ṣeré,ṣeré.
+217,217_se_ere_imarale.ogg,ṣe eré ìmárale,ṣe eré ìmárale.
+218,218_rin_irinajo.ogg,rin ìrìnàjò,rin ìrìnàjò.
+219,219_wako.ogg,wakọ̀,wakọ̀.
+220,220_sare.ogg,sáré,sáré.
+221,221_jokoo.ogg,jókòó,jókòó.
+222,222_dubule.ogg,dùbúlẹ̀,dùbúlẹ̀.
+223,223_fi_sile.ogg,fi sílẹ̀,fi sílẹ̀.
+224,224_gbe_kale.ogg,gbé kalẹ̀,gbé kalẹ̀.
+225,225_mu_wa.ogg,mú wá,mú wá.
+226,226_ji.ogg,jí,jí.
+227,227_sun_lo.ogg,sùn lọ,sùn lọ.
+228,228_we.ogg,wẹ̀,wẹ̀.
+229,229_we.ogg,wẹ̀,wẹ̀.
+230,230_fo.ogg,fọ,fọ.
+231,231_wo_aso.ogg,wọ aṣọ,wọ aṣọ.
+232,232_paaro.ogg,pààrọ̀,pààrọ̀.
+233,233_gbe.ogg,gbé,gbé.
+234,234_yan.ogg,yan,yan.
+235,235_fiwe.ogg,fiwé,fiwé.
+236,236_saferi.ogg,ṣàfẹ́rí,ṣàfẹ́rí.
+237,237_rerin_in_muse.ogg,rẹ́rìn-ín músẹ́,rẹ́rìn-ín músẹ́.
+238,238_rerin_in.ogg,rẹ́rìn-ín,rẹ́rìn-ín.
+239,239_sunkun.ogg,sunkún,sunkún.
+240,240_ki.ogg,kí,kí.
+241,241_dupe.ogg,dúpẹ́,dúpẹ́.
+242,242_pe.ogg,pè,pè.
+243,243_tun_se.ogg,tún ṣe,tún ṣe.
+244,244_tele.ogg,tẹ̀lé,tẹ̀lé.
+245,245_dawo_duro.ogg,dáwọ́ dúró,dáwọ́ dúró.
+246,246_ko_lo_si.ogg,kó lọ sí ibòmíràn,kó lọ sí ibòmíràn.
+247,247_se.ogg,sè,sè.
+248,248_din.ogg,dín,dín.
+249,249_pase.ogg,paṣẹ,paṣẹ.
+250,250_to.ogg,tọ́,tọ́.
+251,251_eniyan.ogg,ènìyàn,ènìyàn.
+252,252_eniyan.ogg,ènìyàn,ènìyàn.
+253,253_okunrin.ogg,ọkùnrin,ọkùnrin.
+254,254_obinrin.ogg,obìnrin,obìnrin.
+255,255_omokunrin.ogg,ọmọkùnrin,ọmọkùnrin.
+256,256_omobinrin.ogg,ọmọbìnrin,ọmọbìnrin.
+257,257_idile.ogg,ìdílé,ìdílé.
+258,258_iya.ogg,ìyá,ìyá.
+259,259_baba.ogg,bàbá,bàbá.
+260,260_obi.ogg,òbí,òbí.
+261,261_omokunrin.ogg,ọmọkùnrin,ọmọkùnrin.
+262,262_omobinrin.ogg,ọmọbìnrin,ọmọbìnrin.
+263,263_arakunrin.ogg,arákùnrin,arákùnrin.
+264,264_arabinrin.ogg,arábìnrin,arábìnrin.
+265,265_ara.ogg,ará,ará.
+266,266_iya_agba.ogg,ìyá àgbà,ìyá àgbà.
+267,267_baba_agba.ogg,bàbá àgbà,bàbá àgbà.
+268,268_aya.ogg,aya,aya.
+269,269_oko.ogg,ọkọ,ọkọ.
+270,270_ololufe.ogg,olólùfẹ́,olólùfẹ́.
+271,271_aladuugbo.ogg,aládùúgbò,aládùúgbò.
+272,272_alabaasise.ogg,alábàáṣiṣẹ́,alábàáṣiṣẹ́.
+273,273_alejo.ogg,àlejò,àlejò.
+274,274_agbalagba.ogg,àgbàlagbà,àgbàlagbà.
+275,275_odo.ogg,ọ̀dọ́,ọ̀dọ́.
+276,276_ibugbe.ogg,ibùgbé,ibùgbé.
+277,277_ile_iyara.ogg,ilé ìyàrá,ilé ìyàrá.
+278,278_ogba.ogg,ọgbà,ọgbà.
+279,279_yara.ogg,yàrá,yàrá.
+280,280_ile_idana.ogg,ilé ìdáná,ilé ìdáná.
+281,281_yara_iwe.ogg,yàrá ìwẹ̀,yàrá ìwẹ̀.
+282,282_yara_isun.ogg,yàrá ìsùn,yàrá ìsùn.
+283,283_yara_igbalejo.ogg,yàrá ìgbàlejò,yàrá ìgbàlejò.
+284,284_ilekun.ogg,ìlẹ̀kùn,ìlẹ̀kùn.
+285,285_ferese.ogg,fèrèsé,fèrèsé.
+286,286_ogiri.ogg,ògiri,ògiri.
+287,287_ile.ogg,ilẹ̀,ilẹ̀.
+288,288_orule.ogg,òrùlé / àjà,"òrùlé, àjà."
+289,289_tabili.ogg,tábìlì,tábìlì.
+290,290_aga.ogg,àga,àga.
+291,291_ibusun.ogg,ibùsùn,ibùsùn.
+292,292_sofa.ogg,sófà,sófà.
+293,293_koboodu.ogg,kọ́bọ̀ọ̀dù,kọ́bọ̀ọ̀dù.
+294,294_fitila.ogg,fìtílà,fìtílà.
+295,295_kokoro.ogg,kọ́kọ́rọ́,kọ́kọ́rọ́.
+296,296_foonu.ogg,fóònù,fóònù.
+297,297_iwe.ogg,ìwé,ìwé.
+298,298_apo.ogg,àpò,àpò.
+299,299_apo_eyin.ogg,àpò ẹ̀yìn,àpò ẹ̀yìn.
+300,300_taweli.ogg,táwẹ́lì,táwẹ́lì.
+301,301_buredi.ogg,búrẹ́dì,búrẹ́dì.
+302,302_eyin.ogg,ẹyin,ẹyin.
+303,303_wara.ogg,wàrà,wàrà.
+304,304_warakasi.ogg,wàràkàṣì,wàràkàṣì.
+305,305_bota.ogg,bọ́tà,bọ́tà.
+306,306_eran.ogg,ẹran,ẹran.
+307,307_eja.ogg,ẹja,ẹja.
+308,308_adie.ogg,adìẹ,adìẹ.
+309,309_iresi.ogg,ìrẹsì,ìrẹsì.
+310,310_pasita.ogg,pásítà,pásítà.
+311,311_isu_oyinbo.ogg,iṣu òyìnbó,iṣu òyìnbó.
+312,312_efo.ogg,ẹ̀fọ́,ẹ̀fọ́.
+313,313_eso.ogg,èso,èso.
+314,314_apu.ogg,ápù,ápù.
+315,315_ogede.ogg,ọ̀gẹ̀dẹ̀,ọ̀gẹ̀dẹ̀.
+316,316_tomati.ogg,tòmátì,tòmátì.
+317,317_alubosa.ogg,àlùbọ́sà,àlùbọ́sà.
+318,318_karooti.ogg,kárọ̀ọ̀tì,kárọ̀ọ̀tì.
+319,319_kofi.ogg,kọfí,kọfí.
+320,320_tii.ogg,tii,tii.
+321,321_omi_eso.ogg,omi èso,omi èso.
+322,322_oti.ogg,ọtí,ọtí.
+323,323_waini.ogg,wáìnì,wáìnì.
+324,324_suga.ogg,sùgà,sùgà.
+325,325_iyo.ogg,iyọ̀,iyọ̀.
+326,326_ounje_aaro.ogg,oúnjẹ àárọ̀,oúnjẹ àárọ̀.
+327,327_ounje_osan.ogg,oúnjẹ ọ̀sán,oúnjẹ ọ̀sán.
+328,328_ounje_ale.ogg,oúnjẹ alẹ́,oúnjẹ alẹ́.
+329,329_ounje.ogg,oúnjẹ,oúnjẹ.
+330,330_awo.ogg,àwo,àwo.
+331,331_ife.ogg,ife,ife.
+332,332_gilaasi.ogg,giláàsì,giláàsì.
+333,333_obe.ogg,ọ̀bẹ,ọ̀bẹ.
+334,334_fooki.ogg,fọ́ọ̀kì,fọ́ọ̀kì.
+335,335_awokoto.ogg,àwokòtò,àwokòtò.
+336,336_igo.ogg,ìgò,ìgò.
+337,337_apo.ogg,àpò,àpò.
+338,338_aso.ogg,aṣọ,aṣọ.
+339,339_aso.ogg,aṣọ,aṣọ.
+340,340_jakeeti.ogg,jákẹ́ẹ̀tì,jákẹ́ẹ̀tì.
+341,341_sokoto.ogg,ṣòkòtò,ṣòkòtò.
+342,342_aso_otutu.ogg,aṣọ òtútù,aṣọ òtútù.
+343,343_seeti.ogg,ṣẹ́ẹ̀tì,ṣẹ́ẹ̀tì.
+344,344_aso_obinrin.ogg,aṣọ obìnrin,aṣọ obìnrin.
+345,345_bata.ogg,bàtà,bàtà.
+346,346_ibose.ogg,ìbọ̀sẹ̀,ìbọ̀sẹ̀.
+347,347_fila.ogg,fìlà,fìlà.
+348,348_ibowo.ogg,ìbọ̀wọ́,ìbọ̀wọ́.
+349,349_aso_orun.ogg,aṣọ ọrùn,aṣọ ọrùn.
+350,350_agborun.ogg,agbòrùn,agbòrùn.
+351,351_gbona.ogg,gbóná,gbóná.
+352,352_tutu.ogg,tútù,tútù.
+353,353_mo.ogg,mọ́,mọ́.
+354,354_doti.ogg,dọ̀tí,dọ̀tí.
+355,355_gbe.ogg,gbẹ,gbẹ.
+356,356_tutu.ogg,tutù,tutù.
+357,357_kun.ogg,kún,kún.
+358,358_ofo.ogg,òfo,òfo.
+359,359_sisi.ogg,ṣíṣí,ṣíṣí.
+360,360_titi.ogg,títì,títì.
+361,361_po.ogg,pọ́,pọ́.
+362,362_won.ogg,wọ́n,wọ́n.
+363,363_dara.ogg,dára,dára.
+364,364_lewa.ogg,lẹ́wà,lẹ́wà.
+365,365_burewa.ogg,burẹ́wà,burẹ́wà.
+366,366_gun.ogg,gùn,gùn.
+367,367_kuru.ogg,kúrú,kúrú.
+368,368_ga.ogg,ga,ga.
+369,369_rele.ogg,rẹ̀lẹ̀,rẹ̀lẹ̀.
+370,370_fe.ogg,fẹ̀,fẹ̀.
+371,371_tooro.ogg,tóóró,tóóró.
+372,372_wuwo.ogg,wúwo,wúwo.
+373,373_yara.ogg,yára,yára.
+374,374_lora.ogg,lọ́ra,lọ́ra.
+375,375_lagbara.ogg,lágbára,lágbára.
+376,376_ebi_n_pa.ogg,ebi ń pa ni,ebi ń pa ni.
+377,377_ongbe_n_gbe.ogg,òǹgbẹ ń gbẹ ni,òǹgbẹ ń gbẹ ni.
+378,378_re.ogg,rẹ̀,rẹ̀.
+379,379_saisan.ogg,ṣàìsàn,ṣàìsàn.
+380,380_lera.ogg,lera,lera.
+381,381_ni_ise_lowo.ogg,ní iṣẹ́ lọ́wọ́,ní iṣẹ́ lọ́wọ́.
+382,382_sile.ogg,ṣílẹ̀,ṣílẹ̀.
+383,383_dun.ogg,dùn,dùn.
+384,384_ni_inu_rere.ogg,ní inú rere,ní inú rere.
+385,385_bale.ogg,balẹ̀,balẹ̀.
+386,386_alailagbara.ogg,aláìlágbára,aláìlágbára.
+387,387_funfun.ogg,funfun,funfun.
+388,388_dudu.ogg,dúdú,dúdú.
+389,389_pupa.ogg,pupa,pupa.
+390,390_buluu.ogg,búlúù,búlúù.
+391,391_awo_ewe.ogg,àwọ̀ ewé,àwọ̀ ewé.
+392,392_yelo.ogg,yẹ́lò,yẹ́lò.
+393,393_buraun.ogg,búráùn,búráùn.
+394,394_papo.ogg,papọ̀,papọ̀.
+395,395_nikan.ogg,nìkan,nìkan.
+396,396_ninu_ile.ogg,nínú ilé,nínú ilé.
+397,397_ni_ita.ogg,ní ìta,ní ìta.
+398,398_nile.ogg,nílé,nílé.
+399,399_lo.ogg,lọ,lọ.
+400,400_nitosi.ogg,nítòsí,nítòsí.
+401,401_ile_itaja.ogg,ilé ìtajà,ilé ìtajà.
+402,402_onibaara.ogg,oníbàárà,oníbàárà.
+403,403_iye_owo.ogg,iye owó,iye owó.
+404,404_owo.ogg,owó,owó.
+405,405_korona.ogg,kórónà,kórónà.
+406,406_banki.ogg,bánkì,bánkì.
+407,407_akoole.ogg,àkọọ́lẹ̀,àkọọ́lẹ̀.
+408,408_kaadi_banki.ogg,káàdì bánkì,káàdì bánkì.
+409,409_iwe_owo.ogg,ìwé owó,ìwé owó.
+410,410_iwe_eri_isanwo.ogg,ìwé ẹ̀rí ìsanwó,ìwé ẹ̀rí ìsanwó.
+411,411_ipese_pataki.ogg,ìpèsè pàtàkì,ìpèsè pàtàkì.
+412,412_edinwo.ogg,ẹ̀dinwó,ẹ̀dinwó.
+413,413_oja.ogg,ọjà,ọjà.
+414,414_iwon.ogg,ìwọ̀n,ìwọ̀n.
+415,415_ibi_isanwo.ogg,ibi ìsanwó,ibi ìsanwó.
+416,416_isanwo.ogg,ìsanwó,ìsanwó.
+417,417_owo_owo.ogg,owó ọwọ́,owó ọwọ́.
+418,418_na.ogg,ná,ná.
+419,419_ta.ogg,tà,tà.
+420,420_ra_oja.ogg,ra ọjà,ra ọjà.
+421,421_ya.ogg,yá,yá.
+422,422_ni.ogg,ní,ní.
+423,423_toju_owo.ogg,tọ́jú owó,tọ́jú owó.
+424,424_haya.ogg,háyà,háyà.
+425,425_da_pada.ogg,dá padà,dá padà.
+426,426_boosi.ogg,bọ́ọ̀sì,bọ́ọ̀sì.
+427,427_oko_oju_irin.ogg,ọkọ̀ ojú irin,ọkọ̀ ojú irin.
+428,428_oko_oju_irin.ogg,ọkọ̀ ojú irin kékeré,ọkọ̀ ojú irin kékeré.
+429,429_oko.ogg,ọkọ̀,ọkọ̀.
+430,430_keke.ogg,kẹ̀kẹ́,kẹ̀kẹ́.
+431,431_oko_ofurufu.ogg,ọkọ̀ òfurufú,ọkọ̀ òfurufú.
+432,432_oko_oju_omi.ogg,ọkọ̀ ojú omi,ọkọ̀ ojú omi.
+433,433_tikeeti.ogg,tíkẹ́ẹ̀tì,tíkẹ́ẹ̀tì.
+434,434_ibudo.ogg,ibùdó,ibùdó.
+435,435_ibudo_boosi.ogg,ibùdó bọ́ọ̀sì,ibùdó bọ́ọ̀sì.
+436,436_papa_oko_ofurufu.ogg,pápá ọkọ̀ òfurufú,pápá ọkọ̀ òfurufú.
+437,437_ona.ogg,ọ̀nà,ọ̀nà.
+438,438_opopona.ogg,òpópónà,òpópónà.
+439,439_maapu.ogg,máàpù,máàpù.
+440,440_irinajo.ogg,ìrìnàjò,ìrìnàjò.
+441,441_isinmi.ogg,ìsinmi,ìsinmi.
+442,442_ile_itura.ogg,ilé ìtura,ilé ìtura.
+443,443_apo_irinajo.ogg,àpò ìrìnàjò,àpò ìrìnàjò.
+444,444_eru.ogg,ẹrù,ẹrù.
+445,445_iwe_irinna.ogg,ìwé ìrìnnà,ìwé ìrìnnà.
+446,446_ijade.ogg,ìjáde,ìjáde.
+447,447_dide.ogg,dídé,dídé.
+448,448_awako.ogg,awakọ̀,awakọ̀.
+449,449_pa_mo.ogg,pa mọ́,pa mọ́.
+450,450_ba.ogg,bá,bá.
+451,451_ise.ogg,iṣẹ́,iṣẹ́.
+452,452_ibi_ise.ogg,ibi iṣẹ́,ibi iṣẹ́.
+453,453_olori.ogg,olórí,olórí.
+454,454_osise.ogg,òṣìṣẹ́,òṣìṣẹ́.
+455,455_agbanisise.ogg,agbanisíṣẹ́,agbanisíṣẹ́.
+456,456_owo_osu.ogg,owó oṣù,owó oṣù.
+457,457_ipo_ise.ogg,ipò iṣẹ́,ipò iṣẹ́.
+458,458_iwe_ibeere_ise.ogg,ìwé ìbéèrè iṣẹ́,ìwé ìbéèrè iṣẹ́.
+459,459_adehun.ogg,àdéhùn,àdéhùn.
+460,460_adehun_ise.ogg,àdéhùn iṣẹ́,àdéhùn iṣẹ́.
+461,461_ijiroro.ogg,ìjíròrò,ìjíròrò.
+462,462_ise_sise.ogg,iṣẹ́ ṣíṣe,iṣẹ́ ṣíṣe.
+463,463_isinmi_die.ogg,ìsinmi díẹ̀,ìsinmi díẹ̀.
+464,464_ofiisi.ogg,ọ́fíìsì,ọ́fíìsì.
+465,465_ile_ise.ogg,ilé-iṣẹ́,ilé-iṣẹ́.
+466,466_ojuse.ogg,ojúṣe,ojúṣe.
+467,467_iriri.ogg,ìrírí,ìrírí.
+468,468_eto.ogg,ètò,ètò.
+469,469_ise_akanse.ogg,iṣẹ́ àkànṣe,iṣẹ́ àkànṣe.
+470,470_ojo_ipari.ogg,ọjọ́ ìparí,ọjọ́ ìparí.
+471,471_sise.ogg,ṣiṣẹ́,ṣiṣẹ́.
+472,472_wa_ise.ogg,wá iṣẹ́,wá iṣẹ́.
+473,473_gbe_eto_kale.ogg,gbé ètò kalẹ̀,gbé ètò kalẹ̀.
+474,474_sise_po.ogg,ṣiṣẹ́ pọ̀,ṣiṣẹ́ pọ̀.
+475,475_jere.ogg,jèrè,jèrè.
+476,476_ile_iwe.ogg,ilé ìwé,ilé ìwé.
+477,477_yunifasiti.ogg,yunifásítì,yunifásítì.
+478,478_akekoo.ogg,akẹ́kọ̀ọ́,akẹ́kọ̀ọ́.
+479,479_akekoo.ogg,akẹ́kọ̀ọ́,akẹ́kọ̀ọ́.
+480,480_oluko.ogg,olùkọ́,olùkọ́.
+481,481_eko.ogg,ẹ̀kọ́,ẹ̀kọ́.
+482,482_kilaasi.ogg,kíláàsì,kíláàsì.
+483,483_wakati.ogg,wákàtí,wákàtí.
+484,484_eko.ogg,ẹ̀kọ́,ẹ̀kọ́.
+485,485_ede.ogg,èdè,èdè.
+486,486_oro.ogg,ọ̀rọ̀,ọ̀rọ̀.
+487,487_gbolohun.ogg,gbólóhùn,gbólóhùn.
+488,488_iwe.ogg,ìwé,ìwé.
+489,489_leta.ogg,lẹ́tà,lẹ́tà.
+490,490_imeeli.ogg,ímeèlì,ímeèlì.
+491,491_iranse.ogg,ìránṣẹ́,ìránṣẹ́.
+492,492_idanwo.ogg,ìdánwò,ìdánwò.
+493,493_ise_ile.ogg,iṣẹ́ ilé,iṣẹ́ ilé.
+494,494_gege.ogg,gègé,gègé.
+495,495_iwe.ogg,ìwé,ìwé.
+496,496_konputa.ogg,kọ̀ǹpútà,kọ̀ǹpútà.
+497,497_se_adase.ogg,ṣe àdáṣe,ṣe àdáṣe.
+498,498_kawe.ogg,kàwé,kàwé.
+499,499_salaye.ogg,ṣàlàyé,ṣàlàyé.
+500,500_tun_so.ogg,tún sọ,tún sọ.
+501,501_ara.ogg,ara,ara.
+502,502_ori.ogg,orí,orí.
+503,503_oju.ogg,ojú,ojú.
+504,504_eti.ogg,etí,etí.
+505,505_imu.ogg,imú,imú.
+506,506_enu.ogg,ẹnu,ẹnu.
+507,507_eyin.ogg,eyín,eyín.
+508,508_orun.ogg,ọrùn,ọrùn.
+509,509_apa.ogg,apá,apá.
+510,510_owo.ogg,ọwọ́,ọwọ́.
+511,511_ika.ogg,ìka,ìka.
+512,512_ese.ogg,ẹsẹ̀ / egungun,"ẹsẹ̀, egungun."
+513,513_ese.ogg,ẹsẹ̀,ẹsẹ̀.
+514,514_eyin.ogg,ẹ̀yìn,ẹ̀yìn.
+515,515_inu.ogg,inú,inú.
+516,516_okan.ogg,ọkàn,ọkàn.
+517,517_dokita.ogg,dókítà,dókítà.
+518,518_dokita_eyin.ogg,dókítà eyín,dókítà eyín.
+519,519_ile_iwosan.ogg,ilé ìwòsàn,ilé ìwòsàn.
+520,520_ile_itaja_oogun.ogg,ilé ìtajà oògùn,ilé ìtajà oògùn.
+521,521_oogun.ogg,oògùn,oògùn.
+522,522_irora.ogg,ìrora,ìrora.
+523,523_iba.ogg,ibà,ibà.
+524,524_iko.ogg,ikọ́,ikọ́.
+525,525_ifarapa.ogg,ìfarapa,ìfarapa.
+526,526_aisan.ogg,àìsàn,àìsàn.
+527,527_iwe_oogun.ogg,ìwé oògùn,ìwé oògùn.
+528,528_itoju.ogg,ìtọ́jú,ìtọ́jú.
+529,529_alaisan.ogg,aláìsàn,aláìsàn.
+530,530_noosi.ogg,nọ́ọ̀sì,nọ́ọ̀sì.
+531,531_oko_alaisan.ogg,ọkọ̀ aláìsàn,ọkọ̀ aláìsàn.
+532,532_olopaa.ogg,ọlọ́pàá,ọlọ́pàá.
+533,533_ina.ogg,iná,iná.
+534,534_ijanba.ogg,ìjàǹbá,ìjàǹbá.
+535,535_ipo_ipaya.ogg,ipò ìpayà,ipò ìpayà.
+536,536_adireesi.ogg,àdírẹ́ẹ̀sì,àdírẹ́ẹ̀sì.
+537,537_nonba.ogg,nọ́ńbà,nọ́ńbà.
+538,538_foomu.ogg,fọ́ọ̀mù,fọ́ọ̀mù.
+539,539_itowobowe.ogg,ìtọwọ́bọ̀wé,ìtọwọ́bọ̀wé.
+540,540_iyonda.ogg,ìyọ̀ǹda,ìyọ̀ǹda.
+541,541_iwe.ogg,ìwé,ìwé.
+542,542_ijoba_ibile.ogg,ìjọba ìbílẹ̀,ìjọba ìbílẹ̀.
+543,543_ise_iranlowo.ogg,iṣẹ́ ìrànlọ́wọ́,iṣẹ́ ìrànlọ́wọ́.
+544,544_ile_ikawe.ogg,ilé ìkàwé,ilé ìkàwé.
+545,545_sayewo.ogg,ṣàyẹ̀wò,ṣàyẹ̀wò.
+546,546_sin.ogg,sín,sín.
+547,547_mi.ogg,mí,mí.
+548,548_seje.ogg,ṣẹ̀jẹ̀,ṣẹ̀jẹ̀.
+549,549_kan_si.ogg,kàn sí,kàn sí.
+550,550_fowo_si.ogg,fọwọ́ sí,fọwọ́ sí.
+551,551_ose.ogg,ọ̀sẹ̀,ọ̀sẹ̀.
+552,552_osu.ogg,oṣù,oṣù.
+553,553_ipari_ose.ogg,ìparí ọ̀sẹ̀,ìparí ọ̀sẹ̀.
+554,554_ojo_aje.ogg,ọjọ́ Ajé,ọjọ́ Ajé.
+555,555_ojo_isegun.ogg,ọjọ́ Ìṣẹ́gun,ọjọ́ Ìṣẹ́gun.
+556,556_ojoru.ogg,ọjọ́rú,ọjọ́rú.
+557,557_ojobo.ogg,ọjọ́bọ̀,ọjọ́bọ̀.
+558,558_ojo_eti.ogg,ọjọ́ Ẹtì,ọjọ́ ẹtì.
+559,559_ojo_abameta.ogg,ọjọ́ Àbámẹ́ta,ọjọ́ Àbámẹ́ta.
+560,560_ojo_aiku.ogg,ọjọ́ Àìkú,ọjọ́ Àìkú.
+561,561_ojo.ogg,ọjọ́,ọjọ́.
+562,562_kalenda.ogg,kàlẹ́ńdà,kàlẹ́ńdà.
+563,563_aago.ogg,aago,aago.
+564,564_iseju.ogg,ìṣẹ́jú,ìṣẹ́jú.
+565,565_iseju_aaya.ogg,ìṣẹ́jú-àáyá,ìṣẹ́jú-àáyá.
+566,566_iyaleta.ogg,ìyálẹ́ta,ìyálẹ́ta.
+567,567_osan.ogg,ọ̀sán,ọ̀sán.
+568,568_akoko_sisi.ogg,àkókò ṣíṣí,àkókò ṣíṣí.
+569,569_idaduro.ogg,ìdádúró,ìdádúró.
+570,570_ni_kutukutu.ogg,ní kùtùkùtù,ní kùtùkùtù.
+571,571_pe.ogg,pẹ́,pẹ́.
+572,572_mejo.ogg,mẹ́jọ,mẹ́jọ.
+573,573_mesan.ogg,mẹ́sàn,mẹ́sàn.
+574,574_mokanla.ogg,mọ́kànlá,mọ́kànlá.
+575,575_mejila.ogg,méjìlá,méjìlá.
+576,576_lo.ogg,lọ,lọ.
+577,577_de.ogg,dé,dé.
+578,578_tesiwaju.ogg,tẹ̀síwájú,tẹ̀síwájú.
+579,579_yi_pada.ogg,yí padà,yí padà.
+580,580_ya.ogg,yà,yà.
+581,581_koja.ogg,kojá,kojá.
+582,582_koja.ogg,kojá,kojá.
+583,583_sonu.ogg,sọnù,sọnù.
+584,584_wa.ogg,wá,wá.
+585,585_sayewo.ogg,ṣàyẹ̀wò,ṣàyẹ̀wò.
+586,586_jerii_si.ogg,jẹ́rìí sí,jẹ́rìí sí.
+587,587_fagile.ogg,fagilé,fagilé.
+588,588_yi_pada.ogg,yí padà,yí padà.
+589,589_seto.ogg,ṣètò,ṣètò.
+590,590_kun.ogg,kún,kún.
+591,591_fi_ranse.ogg,fi ránṣẹ́,fi ránṣẹ́.
+592,592_gba.ogg,gbà,gbà.
+593,593_pa_mo.ogg,pa mọ́,pa mọ́.
+594,594_pin.ogg,pín,pín.
+595,595_ko.ogg,kó,kó.
+596,596_te.ogg,tẹ̀,tẹ̀.
+597,597_fi_pamo.ogg,fi pamọ́,fi pamọ́.
+598,598_wole_tabi_jade.ogg,wọlé tàbí jáde,wọlé tàbí jáde.
+599,599_sise.ogg,ṣiṣẹ́,ṣiṣẹ́.
+600,600_ku.ogg,kù,kù.
+601,601_ero.ogg,èrò,èrò.
+602,602_ero.ogg,èrò,èrò.
+603,603_ero_tuntun.ogg,èrò tuntun,èrò tuntun.
+604,604_oju_iwoye.ogg,ojú ìwòye,ojú ìwòye.
+605,605_aba.ogg,àbá,àbá.
+606,606_imoran.ogg,ìmọ̀ràn,ìmọ̀ràn.
+607,607_asayan.ogg,àṣàyàn,àṣàyàn.
+608,608_ipinnu.ogg,ìpinnu,ìpinnu.
+609,609_isayewo.ogg,ìṣàyẹ̀wò,ìṣàyẹ̀wò.
+610,610_ijiroro.ogg,ìjíròrò,ìjíròrò.
+611,611_ariyanjiyan.ogg,àríyànjiyàn,àríyànjiyàn.
+612,612_oro_ti_a.ogg,ọ̀rọ̀ tí a sọ,ọ̀rọ̀ tí a sọ.
+613,613_igbagbo.ogg,ìgbàgbọ́,ìgbàgbọ́.
+614,614_iyemeji.ogg,iyèméjì,iyèméjì.
+615,615_otito.ogg,òtítọ́,òtítọ́.
+616,616_iro.ogg,irọ́,irọ́.
+617,617_otito.ogg,òtítọ́,òtítọ́.
+618,618_imo.ogg,ìmọ̀,ìmọ̀.
+619,619_oye.ogg,òye,òye.
+620,620_ife.ogg,ìfẹ́,ìfẹ́.
+621,621_ronu.ogg,ronú,ronú.
+622,622_sayewo.ogg,ṣàyẹ̀wò,ṣàyẹ̀wò.
+623,623_dabaa.ogg,dábàá,dábàá.
+624,624_seduro.ogg,ṣedúró,ṣedúró.
+625,625_pinnu.ogg,pinnu,pinnu.
+626,626_imolara.ogg,ìmọ̀lára,ìmọ̀lára.
+627,627_ayo.ogg,ayọ̀,ayọ̀.
+628,628_ibanuje.ogg,ìbànújẹ́,ìbànújẹ́.
+629,629_ibinu.ogg,ìbínú,ìbínú.
+630,630_iberu.ogg,ìbẹ̀rù,ìbẹ̀rù.
+631,631_ireti.ogg,ìrètí,ìrètí.
+632,632_ijakule.ogg,ìjákulẹ̀,ìjákulẹ̀.
+633,633_idaamu.ogg,ìdààmú,ìdààmú.
+634,634_iyalenu.ogg,ìyàlẹ́nu,ìyàlẹ́nu.
+635,635_igberaga.ogg,ìgbéraga,ìgbéraga.
+636,636_feran.ogg,fẹ́ràn,fẹ́ràn.
+637,637_koriira.ogg,kórìíra,kórìíra.
+638,638_kabamo.ogg,kábámọ̀,kábámọ̀.
+639,639_dahun.ogg,dáhùn,dáhùn.
+640,640_binu.ogg,bínú,bínú.
+641,641_banuje.ogg,banújẹ́,banújẹ́.
+642,642_ni_itelorun.ogg,ní ìtẹ́lọ́rùn,ní ìtẹ́lọ́rùn.
+643,643_ja_kule.ogg,já kulẹ̀,já kulẹ̀.
+644,644_daamu.ogg,dààmú,dààmú.
+645,645_gberaga.ogg,gbéraga,gbéraga.
+646,646_ni_ifojusona.ogg,ní ìfojúsọ́nà,ní ìfojúsọ́nà.
+647,647_beru.ogg,bẹ̀rù,bẹ̀rù.
+648,648_da_wa_nikan.ogg,dá wà nìkan,dá wà nìkan.
+649,649_su.ogg,sú,sú.
+650,650_ni_itura.ogg,ní ìtura,ní ìtura.
+651,651_idi.ogg,ìdí,ìdí.
+652,652_okunfa.ogg,okùnfà,okùnfà.
+653,653_ipa.ogg,ipa,ipa.
+654,654_abajade.ogg,àbájáde,àbájáde.
+655,655_iyorisi.ogg,ìyọrísí,ìyọrísí.
+656,656_ibasepo.ogg,ìbáṣepọ̀,ìbáṣepọ̀.
+657,657_ete.ogg,ète,ète.
+658,658_afojusun.ogg,àfojúsùn,àfojúsùn.
+659,659_ojutuu.ogg,ojútùú,ojútùú.
+660,660_isoro.ogg,ìṣòro,ìṣòro.
+661,661_ipenija.ogg,ìpenijà,ìpenijà.
+662,662_anfaani.ogg,àǹfààní,àǹfààní.
+663,663_anfaani.ogg,àǹfààní,àǹfààní.
+664,664_aleebu.ogg,àléébù,àléébù.
+665,665_aini.ogg,àìní,àìní.
+666,666_ibeere.ogg,ìbéèrè,ìbéèrè.
+667,667_ipo.ogg,ipò,ipò.
+668,668_ewu.ogg,ewu,ewu.
+669,669_asise.ogg,àṣìṣe,àṣìṣe.
+670,670_aseyori.ogg,àṣeyọrí,àṣeyọrí.
+671,671_nitori_naa.ogg,nítorí náà,nítorí náà.
+672,672_nipa_bee.ogg,nípa bẹ́ẹ̀,nípa bẹ́ẹ̀.
+673,673_sibesibe.ogg,síbẹ̀síbẹ̀,síbẹ̀síbẹ̀.
+674,674_nitori_naa.ogg,nítorí náà,nítorí náà.
+675,675_nitori_pe.ogg,nítorí pé,nítorí pé.
+676,676_yato.ogg,yàtọ̀,yàtọ̀.
+677,677_jo.ogg,jọ,jọ.
+678,678_rorun.ogg,rọrùn,rọrùn.
+679,679_diju.ogg,díjú,díjú.
+680,680_deedee.ogg,déédéé,déédéé.
+681,681_ajeji.ogg,àjèjì,àjèjì.
+682,682_akanse.ogg,àkànṣe,àkànṣe.
+683,683_deedee.ogg,déédéé,déédéé.
+684,684_deedee.ogg,déédéé,déédéé.
+685,685_seese.ogg,ṣeéṣe,ṣeéṣe.
+686,686_ko_seese.ogg,kò ṣeéṣe,kò ṣeéṣe.
+687,687_pon_dandan.ogg,pọn dandan,pọn dandan.
+688,688_ko_pon_dandan.ogg,kò pọn dandan,kò pọn dandan.
+689,689_otito.ogg,òtítọ́,òtítọ́.
+690,690_eke.ogg,èké,èké.
+691,691_ododo.ogg,òdodo,òdodo.
+692,692_aisododo.ogg,àìṣòdodo,àìṣòdodo.
+693,693_rere.ogg,rere,rere.
+694,694_buburu.ogg,búburú,búburú.
+695,695_pato.ogg,pàtó,pàtó.
+696,696_aifojuri.ogg,àìfojúrí,àìfojúrí.
+697,697_to_buru.ogg,tó burú,tó burú.
+698,698_riro.ogg,rírọ̀,rírọ̀.
+699,699_gbooro.ogg,gbòòrò,gbòòrò.
+700,700_ni_idiwon.ogg,ní ìdíwọ̀n,ní ìdíwọ̀n.
+701,701_iyipada.ogg,ìyípadà,ìyípadà.
+702,702_idagbasoke.ogg,ìdàgbàsókè,ìdàgbàsókè.
+703,703_idagba.ogg,ìdàgbà,ìdàgbà.
+704,704_iposi.ogg,ìpọ̀sí,ìpọ̀sí.
+705,705_idinku.ogg,ìdínkù,ìdínkù.
+706,706_ibere.ogg,ìbẹ̀rẹ̀,ìbẹ̀rẹ̀.
+707,707_opin.ogg,òpin,òpin.
+708,708_ojo_iwaju.ogg,ọjọ́ iwájú,ọjọ́ iwájú.
+709,709_igba_atijo.ogg,ìgbà àtijọ́,ìgbà àtijọ́.
+710,710_akoko.ogg,àkókò,àkókò.
+711,711_ilana.ogg,ìlànà,ìlànà.
+712,712_mu_dagba.ogg,mú dàgbà,mú dàgbà.
+713,713_dagba.ogg,dàgbà,dàgbà.
+714,714_po_si_i.ogg,pọ̀ sí i,pọ̀ sí i.
+715,715_din_ku.ogg,dín kù,dín kù.
+716,716_mu_dara_si.ogg,mú dára sí i,mú dára sí i.
+717,717_buru_si_i.ogg,burú sí i,burú sí i.
+718,718_da.ogg,dá,dá.
+719,719_ko.ogg,kọ́,kọ́.
+720,720_pa_run.ogg,pa run,pa run.
+721,721_poora.ogg,pòórá,pòórá.
+722,722_yo.ogg,yọ,yọ.
+723,723_duro_pe.ogg,dúró pé,dúró pé.
+724,724_pa_mo.ogg,pa mọ́,pa mọ́.
+725,725_ni_ipa_lori.ogg,ní ipa lórí,ní ipa lórí.
+726,726_ibasepo.ogg,ìbáṣepọ̀,ìbáṣepọ̀.
+727,727_ibasepo.ogg,ìbáṣepọ̀,ìbáṣepọ̀.
+728,728_ibasepo_ore.ogg,ìbáṣepọ̀ ọ̀rẹ́,ìbáṣepọ̀ ọ̀rẹ́.
+729,729_ife.ogg,ìfẹ́,ìfẹ́.
+730,730_igbekele.ogg,ìgbẹ́kẹ̀lé,ìgbẹ́kẹ̀lé.
+731,731_owo.ogg,ọ̀wọ̀,ọ̀wọ̀.
+732,732_aabo.ogg,ààbò,ààbò.
+733,733_ija.ogg,ìjà,ìjà.
+734,734_ija.ogg,ìjà,ìjà.
+735,735_isokan.ogg,ìṣọ̀kan,ìṣọ̀kan.
+736,736_aisokan.ogg,àìṣọ̀kan,àìṣọ̀kan.
+737,737_awujo.ogg,àwùjọ,àwùjọ.
+738,738_ifowosowopo.ogg,ìfọwọ́sowọ́pọ̀,ìfọwọ́sowọ́pọ̀.
+739,739_ibasepo.ogg,ìbáṣepọ̀,ìbáṣepọ̀.
+740,740_eni_ti_a.ogg,ẹni tí a ń bá sọ̀rọ̀,ẹni tí a ń bá sọ̀rọ̀.
+741,741_gbekele.ogg,gbẹ́kẹ̀lé,gbẹ́kẹ̀lé.
+742,742_bowo_fun.ogg,bọ̀wọ̀ fún,bọ̀wọ̀ fún.
+743,743_se_atileyin.ogg,ṣe àtìlẹ́yìn,ṣe àtìlẹ́yìn.
+744,744_dari_ji.ogg,dárí jì,dárí jì.
+745,745_ja.ogg,jà,jà.
+746,746_jiroro.ogg,jíròrò,jíròrò.
+747,747_seleri.ogg,ṣèlérí,ṣèlérí.
+748,748_feti_si.ogg,fetí sí,fetí sí.
+749,749_gba.ogg,gbà,gbà.
+750,750_ko.ogg,kọ̀,kọ̀.
+751,751_sapejuwe.ogg,ṣàpèjúwe,ṣàpèjúwe.
+752,752_daruko.ogg,dárúkọ,dárúkọ.
+753,753_tumo_si.ogg,túmọ̀ sí,túmọ̀ sí.
+754,754_kan.ogg,kan,kan.
+755,755_so_jade.ogg,sọ jáde,sọ jáde.
+756,756_fi_han.ogg,fi hàn,fi hàn.
+757,757_toka.ogg,tọ́ka,tọ́ka.
+758,758_sawari.ogg,ṣàwárí,ṣàwárí.
+759,759_sakiyesi.ogg,ṣàkíyèsí,ṣàkíyèsí.
+760,760_mo.ogg,mọ̀,mọ̀.
+761,761_ro_pe.ogg,rò pé,rò pé.
+762,762_so_pe.ogg,sọ pé,sọ pé.
+763,763_salaye_idi.ogg,ṣàlàyé ìdí,ṣàlàyé ìdí.
+764,764_fi_han_pe.ogg,fi hàn pé ó jẹ́ òtítọ́,fi hàn pé ó jẹ́ òtítọ́.
+765,765_ronu_nipa.ogg,ronú nípa,ronú nípa.
+766,766_yanju.ogg,yanjú,yanjú.
+767,767_se_aseyori.ogg,ṣe àṣeyọrí,ṣe àṣeyọrí.
+768,768_yera_fun.ogg,yẹra fún,yẹra fún.
+769,769_gba_laaye.ogg,gbà láàyè,gbà láàyè.
+770,770_ko.ogg,kọ̀,kọ̀.
+771,771_beere.ogg,béèrè,béèrè.
+772,772_kan.ogg,kan,kan.
+773,773_ni_ninu.ogg,ní nínú,ní nínú.
+774,774_da_lori.ogg,dá lórí,dá lórí.
+775,775_ba_mu.ogg,bá mu,bá mu.
+776,776_pelu.ogg,pẹ̀lú,pẹ̀lú.
+777,777_ni_iha_keji.ogg,ní ìhà kejì,ní ìhà kejì.
+778,778_sibe.ogg,síbẹ̀,síbẹ̀.
+779,779_lati_igba_ti.ogg,láti ìgbà tí,láti ìgbà tí.
+780,780_bi_o_tile.ogg,bí ó tilẹ̀ jẹ́ pé,bí ó tilẹ̀ jẹ́ pé.
+781,781_boya.ogg,bóyá,bóyá.
+782,782_ati_ati.ogg,àti ... àti,àti àti.
+783,783_ki_i_se.ogg,kì í ṣe ... tàbí,kì í ṣe tàbí.
+784,784_bi_bee_ko.ogg,bí bẹ́ẹ̀ kọ́,bí bẹ́ẹ̀ kọ́.
+785,785_paapaa.ogg,pàápàá,pàápàá.
+786,786_paapaa.ogg,pàápàá,pàápàá.
+787,787_feree.ogg,fẹ́rẹ̀ẹ́,fẹ́rẹ̀ẹ́.
+788,788_die.ogg,díẹ̀,díẹ̀.
+789,789_patapata.ogg,pátápátá,pátápátá.
+790,790_ni_apa_kan.ogg,ní apá kan,ní apá kan.
+791,791_ni_iwon.ogg,ní ìwọ̀n,ní ìwọ̀n.
+792,792_gele.ogg,gẹ́lẹ́,gẹ́lẹ́.
+793,793_ni_ti_gidi.ogg,ní ti gidi,ní ti gidi.
+794,794_ni_ti_gidi.ogg,ní ti gidi,ní ti gidi.
+795,795_boya.ogg,bóyá,bóyá.
+796,796_nigba_pupo.ogg,nígbà púpọ̀,nígbà púpọ̀.
+797,797_sibe.ogg,síbẹ̀,síbẹ̀.
+798,798_nigba_gbogbo.ogg,nígbà gbogbo,nígbà gbogbo.
+799,799_gele.ogg,gẹ́lẹ́,gẹ́lẹ́.
+800,800_nikeyin.ogg,níkẹyìn,níkẹyìn.
+801,801_awujo.ogg,àwùjọ,àwùjọ.
+802,802_orile_ede.ogg,orílẹ̀-èdè,orílẹ̀-èdè.
+803,803_ijoba.ogg,ìjọba,ìjọba.
+804,804_ilu.ogg,ìlú,ìlú.
+805,805_abule.ogg,abúlé,abúlé.
+806,806_awon_eniyan.ogg,àwọn ènìyàn,àwọn ènìyàn.
+807,807_iye_awon_eniyan.ogg,iye àwọn ènìyàn,iye àwọn ènìyàn.
+808,808_olugbe.ogg,olùgbé,olùgbé.
+809,809_omo_orile_ede.ogg,ọmọ orílẹ̀-èdè,ọmọ orílẹ̀-èdè.
+810,810_ijoba.ogg,ìjọba,ìjọba.
+811,811_egbe_oloselu.ogg,ẹgbẹ́ olóṣèlú,ẹgbẹ́ olóṣèlú.
+812,812_oloselu.ogg,olóṣèlú,olóṣèlú.
+813,813_iselu.ogg,ìṣèlú,ìṣèlú.
+814,814_ijoba_ti_awon.ogg,ìjọba tí àwọn ènìyàn ń yàn,ìjọba tí àwọn ènìyàn ń yàn.
+815,815_ofin.ogg,òfin,òfin.
+816,816_eto.ogg,ẹ̀tọ́,ẹ̀tọ́.
+817,817_ojuse.ogg,ojúṣe,ojúṣe.
+818,818_ominira.ogg,òmìnira,òmìnira.
+819,819_idogba.ogg,ìdọ́gba,ìdọ́gba.
+820,820_oro_aje.ogg,ọrọ̀ ajé,ọrọ̀ ajé.
+821,821_owo_ori.ogg,owó orí,owó orí.
+822,822_aala.ogg,ààlà,ààlà.
+823,823_ogun.ogg,ogun,ogun.
+824,824_alaafia.ogg,àlàáfíà,àlàáfíà.
+825,825_agbara.ogg,agbára,agbára.
+826,826_iroyin.ogg,ìròyìn,ìròyìn.
+827,827_iwe_iroyin.ogg,ìwé ìròyìn,ìwé ìròyìn.
+828,828_oniroyin.ogg,oníròyìn,oníròyìn.
+829,829_apileko.ogg,àpilẹ̀kọ,àpilẹ̀kọ.
+830,830_akole.ogg,àkọlé,àkọlé.
+831,831_iroyin.ogg,ìròyìn,ìròyìn.
+832,832_orisun.ogg,orísun,orísun.
+833,833_ifitonileti.ogg,ìfitónilétí,ìfitónilétí.
+834,834_alaye.ogg,àlàyé,àlàyé.
+835,835_isele.ogg,ìṣẹ̀lẹ̀,ìṣẹ̀lẹ̀.
+836,836_ipo.ogg,ipò,ipò.
+837,837_oro.ogg,ọ̀rọ̀,ọ̀rọ̀.
+838,838_koko_oro.ogg,kókó ọ̀rọ̀,kókó ọ̀rọ̀.
+839,839_ijiroro.ogg,ìjíròrò,ìjíròrò.
+840,840_iforowanilenuwo.ogg,ìfọ̀rọ̀wánilẹ́nuwò,ìfọ̀rọ̀wánilẹ́nuwò.
+841,841_aworan.ogg,àwòrán,àwòrán.
+842,842_fidio.ogg,fídíò,fídíò.
+843,843_ohun.ogg,ohùn,ohùn.
+844,844_ikanni.ogg,ikanni,ikanni.
+845,845_iranse.ogg,ìránṣẹ́,ìránṣẹ́.
+846,846_iwadii.ogg,ìwádìí,ìwádìí.
+847,847_iwadii.ogg,ìwádìí,ìwádìí.
+848,848_imo_sayensi.ogg,ìmọ̀ sáyẹ́ǹsì,ìmọ̀ sáyẹ́ǹsì.
+849,849_isiro.ogg,ìṣirò,ìṣirò.
+850,850_eri.ogg,ẹ̀rí,ẹ̀rí.
+851,851_imo_ero.ogg,ìmọ̀ ẹ̀rọ,ìmọ̀ ẹ̀rọ.
+852,852_intaneeti.ogg,íńtánẹ́ẹ̀tì,íńtánẹ́ẹ̀tì.
+853,853_netiwooki.ogg,nẹ́tíwọ́ọ̀kì,nẹ́tíwọ́ọ̀kì.
+854,854_ojuewe_ayelujara.ogg,ojúewé ayélujára,ojúewé ayélujára.
+855,855_oju_ero.ogg,ojú ẹ̀rọ,ojú ẹ̀rọ.
+856,856_patako_itewe.ogg,pátákó ìtẹ̀wé,pátákó ìtẹ̀wé.
+857,857_ero_itewe.ogg,ẹ̀rọ ìtẹ̀wé,ẹ̀rọ ìtẹ̀wé.
+858,858_faili.ogg,fáìlì,fáìlì.
+859,859_apo_iwe.ogg,àpò ìwé,àpò ìwé.
+860,860_eto.ogg,ètò,ètò.
+861,861_apu.ogg,ápù,ápù.
+862,862_oro_asina.ogg,ọ̀rọ̀ aṣínà,ọ̀rọ̀ aṣínà.
+863,863_olulo.ogg,olùlò,olùlò.
+864,864_ijapo.ogg,ìjápọ̀,ìjápọ̀.
+865,865_botinni.ogg,bọ́tìnnì,bọ́tìnnì.
+866,866_batiri.ogg,bátìrì,bátìrì.
+867,867_ero_igba_agbara.ogg,ẹ̀rọ ìgbà agbára,ẹ̀rọ ìgbà agbára.
+868,868_ina_manamana.ogg,iná mànàmáná,iná mànàmáná.
+869,869_okun.ogg,okùn,okùn.
+870,870_ero.ogg,ẹ̀rọ,ẹ̀rọ.
+871,871_enjinni.ogg,ẹ́ńjìnnì,ẹ́ńjìnnì.
+872,872_ise.ogg,iṣẹ́,iṣẹ́.
+873,873_eto.ogg,ètò,ètò.
+874,874_aabo.ogg,ààbò,ààbò.
+875,875_ohun_elo.ogg,ohun èlò,ohun èlò.
+876,876_iseda.ogg,ìṣẹ̀dá,ìṣẹ̀dá.
+877,877_ayika.ogg,àyíká,àyíká.
+878,878_oke.ogg,òkè,òkè.
+879,879_igbo.ogg,igbó,igbó.
+880,880_adagun.ogg,adágún,adágún.
+881,881_odo.ogg,odò,odò.
+882,882_okun.ogg,òkun,òkun.
+883,883_okun.ogg,òkun,òkun.
+884,884_ona_omi_laaarin.ogg,ọ̀nà omi láàárín òkè,ọ̀nà omi láàárín òkè.
+885,885_erekusu.ogg,erékùṣù,erékùṣù.
+886,886_eti_okun.ogg,etí òkun,etí òkun.
+887,887_afonifoji.ogg,àfonífojì,àfonífojì.
+888,888_oke_kekere.ogg,òkè kékeré,òkè kékeré.
+889,889_okuta.ogg,òkúta,òkúta.
+890,890_ile.ogg,ilẹ̀,ilẹ̀.
+891,891_ohun_ogbin.ogg,ohun ọ̀gbìn,ohun ọ̀gbìn.
+892,892_ododo.ogg,òdòdó,òdòdó.
+893,893_ewe.ogg,ewé,ewé.
+894,894_gbongbo.ogg,gbòngbò,gbòngbò.
+895,895_koriko.ogg,koríko,koríko.
+896,896_aja.ogg,ajá,ajá.
+897,897_ologbo.ogg,ológbò,ológbò.
+898,898_eye.ogg,ẹyẹ,ẹyẹ.
+899,899_esin.ogg,ẹṣin,ẹṣin.
+900,900_kokoro.ogg,kòkòrò,kòkòrò.
+901,901_oju_ojo.ogg,ojú ọjọ́,ojú ọjọ́.
+902,902_oju_ojo_igba.ogg,ojú ọjọ́ ìgbà pípẹ́,ojú ọjọ́ ìgbà pípẹ́.
+903,903_oorun.ogg,oòrùn,oòrùn.
+904,904_osupa.ogg,òṣùpá,òṣùpá.
+905,905_orun.ogg,ọ̀run,ọ̀run.
+906,906_ikuukuu.ogg,ìkùùkuu,ìkùùkuu.
+907,907_ojo.ogg,òjò,òjò.
+908,908_ojo_didi.ogg,òjò dídì,òjò dídì.
+909,909_afefe.ogg,afẹ́fẹ́,afẹ́fẹ́.
+910,910_iji.ogg,ìjì,ìjì.
+911,911_ikuukuu.ogg,ìkùùkuu,ìkùùkuu.
+912,912_yinyin.ogg,yìnyín,yìnyín.
+913,913_iwon_ooru.ogg,ìwọ̀n ooru,ìwọ̀n ooru.
+914,914_ipele.ogg,ìpele,ìpele.
+915,915_igba_iruwe.ogg,ìgbà ìrúwé,ìgbà ìrúwé.
+916,916_igba_eerun.ogg,ìgbà ẹ̀ẹ̀rùn,ìgbà ẹ̀ẹ̀rùn.
+917,917_igba_ikore.ogg,ìgbà ìkórè,ìgbà ìkórè.
+918,918_igba_otutu.ogg,ìgbà òtútù,ìgbà òtútù.
+919,919_igba_odun.ogg,ìgbà ọdún,ìgbà ọdún.
+920,920_imole.ogg,ìmọ́lẹ̀,ìmọ́lẹ̀.
+921,921_okunkun.ogg,òkùnkùn,òkùnkùn.
+922,922_ro.ogg,rọ̀,rọ̀.
+923,923_yo.ogg,yọ́,yọ́.
+924,924_fe.ogg,fẹ́,fẹ́.
+925,925_di.ogg,dì,dì.
+926,926_asa.ogg,àṣà,àṣà.
+927,927_itan.ogg,ìtàn,ìtàn.
+928,928_asa_ibile.ogg,àṣà ìbílẹ̀,àṣà ìbílẹ̀.
+929,929_esin.ogg,ẹ̀sìn,ẹ̀sìn.
+930,930_ise_ona.ogg,iṣẹ́ ọnà,iṣẹ́ ọnà.
+931,931_orin.ogg,orin,orin.
+932,932_orin.ogg,orin,orin.
+933,933_fiimu.ogg,fíìmù,fíìmù.
+934,934_ile_isere.ogg,ilé ìṣeré,ilé ìṣeré.
+935,935_ile_isafihan.ogg,ilé ìṣàfihàn,ilé ìṣàfihàn.
+936,936_ipade_orin.ogg,ìpàdé orin,ìpàdé orin.
+937,937_ajoyo.ogg,àjọyọ̀,àjọyọ̀.
+938,938_ariya.ogg,àríyá,àríyá.
+939,939_ojo_ibi.ogg,ọjọ́ ìbí,ọjọ́ ìbí.
+940,940_ebun.ogg,ẹ̀bùn,ẹ̀bùn.
+941,941_ere.ogg,eré,eré.
+942,942_ere.ogg,eré,eré.
+943,943_ere_idaraya.ogg,eré ìdárayá,eré ìdárayá.
+944,944_ere_idaraya.ogg,eré ìdárayá,eré ìdárayá.
+945,945_idije.ogg,ìdíje,ìdíje.
+946,946_egbe.ogg,ẹgbẹ́,ẹgbẹ́.
+947,947_ere_ife.ogg,eré ìfẹ́,eré ìfẹ́.
+948,948_korin.ogg,kọrin,kọrin.
+949,949_jo.ogg,jó,jó.
+950,950_ya_aworan.ogg,ya àwòrán,ya àwòrán.
+951,951_kopa.ogg,kópa,kópa.
+952,952_se_afikun.ogg,ṣe àfikún,ṣe àfikún.
+953,953_dibo.ogg,dìbò,dìbò.
+954,954_soju.ogg,ṣojú,ṣojú.
+955,955_seto.ogg,ṣètò,ṣètò.
+956,956_seto.ogg,ṣètò,ṣètò.
+957,957_so_fun.ogg,sọ fún,sọ fún.
+958,958_te_jade.ogg,tẹ̀ jáde,tẹ̀ jáde.
+959,959_royin.ogg,ròyìn,ròyìn.
+960,960_se_atunse.ogg,ṣe àtúnṣe,ṣe àtúnṣe.
+961,961_fi_sori_ero.ogg,fi sórí ẹ̀rọ,fi sórí ẹ̀rọ.
+962,962_so_po.ogg,so pọ̀,so pọ̀.
+963,963_pa_re.ogg,pa rẹ́,pa rẹ́.
+964,964_daabo_bo.ogg,dáàbò bò,dáàbò bò.
+965,965_ba_ayika_je.ogg,ba àyíká jẹ́,ba àyíká jẹ́.
+966,966_ya_soto.ogg,yà sọ́tọ̀,yà sọ́tọ̀.
+967,967_ju.ogg,jù,jù.
+968,968_mu.ogg,mú,mú.
+969,969_mu.ogg,mú,mú.
+970,970_bo.ogg,bọ́,bọ́.
+971,971_we.ogg,wẹ̀,wẹ̀.
+972,972_gun.ogg,gun,gun.
+973,973_gun_keke.ogg,gun kẹ̀kẹ́,gun kẹ̀kẹ́.
+974,974_ya_foto.ogg,ya fọ́tò,ya fọ́tò.
+975,975_se_ajoyo.ogg,ṣe àjọyọ̀,ṣe àjọyọ̀.
+976,976_ti_gbogbo_eniyan.ogg,ti gbogbo ènìyàn,ti gbogbo ènìyàn.
+977,977_ti_ara_eni.ogg,ti ara ẹni,ti ara ẹni.
+978,978_ti_agbegbe.ogg,ti agbègbè,ti agbègbè.
+979,979_ti_orile_ede.ogg,ti orílẹ̀-èdè,ti orílẹ̀-èdè.
+980,980_ti_agbaye.ogg,ti àgbáyé,ti àgbáyé.
+981,981_ti_iselu.ogg,ti ìṣèlú,ti ìṣèlú.
+982,982_ti_oro_aje.ogg,ti ọrọ̀ ajé,ti ọrọ̀ ajé.
+983,983_ti_ero.ogg,ti ẹ̀rọ,ti ẹ̀rọ.
+984,984_ti_imo_ero.ogg,ti ìmọ̀ ẹ̀rọ,ti ìmọ̀ ẹ̀rọ.
+985,985_ode_oni.ogg,òde òní,òde òní.
+986,986_ti_iseda.ogg,ti ìṣẹ̀dá,ti ìṣẹ̀dá.
+987,987_atowoda.ogg,àtọwọ́dá,àtọwọ́dá.
+988,988_to_daa_fun.ogg,tó dáa fún àyíká,tó dáa fún àyíká.
+989,989_lewu.ogg,léwu,léwu.
+990,990_lailewu.ogg,láìléwu,láìléwu.
+991,991_lewa.ogg,lẹ́wà,lẹ́wà.
+992,992_sokunkun.ogg,ṣókùnkùn,ṣókùnkùn.
+993,993_kedere.ogg,kedere,kedere.
+994,994_tuntun.ogg,tuntun,tuntun.
+995,995_pon.ogg,pọ́n,pọ́n.
+996,996_laaye.ogg,láàyè,láàyè.
+997,997_oku.ogg,òkú,òkú.
+998,998_ni_ominira.ogg,ní òmìnira,ní òmìnira.
+999,999_ti_gbogbo_eniyan.ogg,ti gbogbo ènìyàn,ti gbogbo ènìyàn.
+1000,1000_gbajumo.ogg,gbajúmọ̀,gbajúmọ̀.
