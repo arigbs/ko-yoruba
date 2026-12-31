@@ -14,6 +14,10 @@ Current version: **v.0.0.0.1**
 The web app is published at `https://arigbs.github.io/orita/apps/ko-yoruba/`.
 Downloadable builds are on the [releases page](https://github.com/arigbs/ko-yoruba/releases).
 
+## How-to video
+
+A three-minute walkthrough of the web app and the Windows download: [watch or download the how-to video](docs/ko-yoruba-how-to.mp4) (MP4, about 8 MB).
+
 ## Layout
 
 - `index.html`, `styles.css`, `app.js`, `version.js`, `main.js`: the app
